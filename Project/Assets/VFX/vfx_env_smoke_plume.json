@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "name": "vfx_env_smoke_plume",
+  "spawnRatePerSec": 0.0,
+  "layers": [
+    {
+      "layerName": "Dark_Ruin_Smoke",
+      "shape": "SoftOrb",
+      "angleMode": "Random",
+      "spawnCount": 3,
+      "delay": 0.0,
+      "delayJitter": 0.22,
+      "lifetimeMin": 2.4,
+      "lifetimeMax": 4.2,
+      "speedMin": 0.28,
+      "speedMax": 0.68,
+      "directionBias": 0.20,
+      "upwardBias": 0.92,
+      "spawnRadius": 0.55,
+      "gravity": 0.22,
+      "drag": 0.35,
+      "startSize": 0.65,
+      "endSize": 2.35,
+      "aspectRatio": 1.0,
+      "shapeParam": 0.15,
+      "startColor": [ 0.16, 0.15, 0.17, 0.34 ],
+      "endColor": [ 0.09, 0.09, 0.11, 0.0 ],
+      "emissiveMultiplier": 0.65,
+      "additiveBlend": false,
+      "dissolveStrength": 0.85,
+      "alignToVelocity": false,
+      "easeOutScale": false
+    }
+  ]
+}

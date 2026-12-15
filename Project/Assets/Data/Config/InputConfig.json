@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "actions": {
+    "MoveForward":   [ "W" ],
+    "MoveBackward":  [ "S" ],
+    "MoveLeft":      [ "A" ],
+    "MoveRight":     [ "D" ],
+    "Jump":          [ "Space" ],
+    "Dodge":         [ "Shift", "C" ],
+    "Sprint":        [ "Shift" ],
+    "Ult":           [ "R" ],
+    "LockOn":        [ "MMB", "F" ],
+    "StartGame":     [ "Enter", "Space" ],
+    "RetryBattle":   [ "R" ],
+    "ReturnToTitle": [ "T" ],
+    "Pause":         [ "Escape" ],
+    "ToggleEditor":  [ "Tab" ],
+    "HotReload":     [ "F8" ],
+    "WarpArea1":     [ "F1" ],
+    "WarpArea2":     [ "F2" ],
+    "WarpArea3":     [ "F3" ],
+    "WarpArea4":     [ "F4" ]
+  }
+}

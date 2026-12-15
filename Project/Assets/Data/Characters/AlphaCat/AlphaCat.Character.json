@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 2,
+  "identity": {
+    "characterId": "AlphaCat",
+    "displayName": "ボス: AlphaCat",
+    "team": "Enemy",
+    "isBoss": true,
+    "partnerEntityName": "Boss_OmegaCat"
+  },
+  "visual": {
+    "modelAssetPath": "Assets/Art/Characters/Enemies/AlphaCat/Alpha_Cat.gltf",
+    "weaponModelPath": "",
+    "weaponAttachBone": "Hand_R",
+    "weaponTrailBaseOffset": [
+      -0.035,
+      0.0,
+      0.0
+    ],
+    "weaponTrailTipOffset": [
+      -0.92,
+      -0.02,
+      0.0
+    ]
+  },
+  "stats": {
+    "maxHealth": 540,
+    "maxStamina": 100,
+    "staminaRegenPerSec": 20.0,
+    "dodgeStaminaCost": 20.0,
+    "attackStaminaCost": 10.0,
+    "sprintStaminaPerSec": 15.0,
+    "baseAttackPower": 22,
+    "moveSpeed": 5.2,
+    "sprintSpeed": 6.9,
+    "dodgeSpeed": 15.0,
+    "dodgeDuration": 0.24,
+    "dodgeInvincibleSec": 0.0,
+    "hurtBoxRadius": 0.85,
+    "hurtBoxHeight": 1.9,
+    "maxPoise": 140
+  },
+  "clips": {
+    "idle": "Idle",
+    "walk": "Walk_F",
+    "run": "Run",
+    "hit": "Hit",
+    "died": "Died",
+    "omen": "Omen",
+    "rearGap": "Rear_Gap",
+    "roar": "Roar"
+  },
+  "weapons": [],
+  "comboActions": [],
+  "ai": {
+    "stateTreePath": "Assets/Data/Characters/AlphaCat/AlphaCat.StateTree.json",
+    "aggroRange": 26,
+    "attackRange": 5.4,
+    "preferredDistance": 4.2,
+    "circlingSpeed": 2.2,
+    "attackCooldown": 1.65,
+    "usesCombatToken": true
+  },
+  "boss": {
+    "initialRoarDuration": 1.75,
+    "enrageRoarDuration": 1.50,
+    "hover": {},
+    "shield": {},
+    "particleFormation": {}
+  },
+  "attacks": [
+    {
+      "id": "Alpha_RightClaw",
+      "displayName": "Alpha_RightClaw",
+      "clipName": "Attack_1",
+      "playbackSpeed": 1.2400000095367432,
+      "windupClipName": "Omen",
+      "windupDuration": 0.7400000095367432,
+      "windupAnimSpeed": 0.8999999761581421,
+      "trackingLockTime": 0.23999999463558197,
+      "recoveryClipName": "Rear_Gap",
+      "recoveryDuration": 0.699999988079071,
+      "recoveryAnimSpeed": 1.399999976158142,
+      "canCancelByHit": true,
+      "minRange": 0.0,
+      "maxRange": 3.5,
+      "weight": 1.2000000476837158,
+      "cooldown": 2.0,
+      "frameRate": 60,
+      "totalFrames": 112,
+      "phases": {
+        "windupEndFrame": 59,
+        "activeEndFrame": 72,
+        "stepStartFrame": 54,
+        "stepEndFrame": 69,
+        "stepSpeed": 2.5,
+        "cancelStartFrame": 90,
+        "cancelEndFrame": 112,
+        "invincibleStartFrame": 0,
+        "invincibleEndFrame": 0
+      },
+      "events": [
+        {
+          "name": "HitBox_main",
+          "type": "HitBox",
+          "startFrame": 60,
+          "endFrame": 70,
+          "hitBox": {
+            "boneName": "root",
+            "attachToBone": false,
+            "shape": "Fan",
+            "localOffset": [
+              0.0,
+              0.699999988079071,
+              0.0
+            ],
+            "radius": 3.4000000953674316,
+            "capsuleHalfHeight": 0.4000000059604645,
+            "boxHalfExtents": [
+              0.6000000238418579,
+              0.6000000238418579,
+              0.800000011920929
+            ],
+            "fanAngleDegrees": 135.0,
+            "fanHeight": 2.0,
+            "damageMultiplier": 1.0,
+            "hitStopSeconds": 0.05999999865889549,
+            "knockbackForce": 4.0,
+            "isUnblockable": false,
+            "hitVfxPath": "Assets/VFX/Hit_EnemyClaw.json"
+          }
+        },
+        {
+          "name": "SE_Attack_1",
+          "type": "Audio",
+          "startFrame": 58,
+          "endFrame": 65,
+          "audio": {
+            "audioAssetPath": "se_enemy_claw",
+            "volume": 0.8199999928474426
+          }
+        }
+      ]
+    },
+    {
+      "id": "Alpha_Bite",
+      "displayName": "Alpha_Bite",
+      "clipName": "Attack_2",
+      "playbackSpeed": 1.159999966621399,
+      "windupClipName": "Omen",
+      "windupDuration": 0.8199999928474426,
+      "windupAnimSpeed": 0.800000011920929,
+      "trackingLockTime": 0.25999999046325684,
+      "recoveryClipName": "Rear_Gap",
+      "recoveryDuration": 1.5499999523162842,
+      "recoveryAnimSpeed": 0.8999999761581421,
+      "canCancelByHit": false,
+      "minRange": 0.800000011920929,
+      "maxRange": 4.5,
+      "weight": 1.100000023841858,
+      "cooldown": 3.4000000953674316,
+      "superArmor": true,
+      "frameRate": 60,
+      "totalFrames": 132,
+      "phases": {
+        "windupEndFrame": 60,
+        "activeEndFrame": 78,
+        "stepStartFrame": 55,
+        "stepEndFrame": 71,
+        "stepSpeed": 4.800000190734863,
+        "cancelStartFrame": 108,
+        "cancelEndFrame": 132,
+        "invincibleStartFrame": 0,
+        "invincibleEndFrame": 0
+      },
+      "events": [
+        {
+          "name": "HitBox_main",
+          "type": "HitBox",
+          "startFrame": 61,
+          "endFrame": 75,
+          "hitBox": {
+            "boneName": "root",
+            "attachToBone": false,
+            "shape": "Sphere",
+            "localOffset": [
+              0.0,
+              1.0,
+              1.7999999523162842
+            ],
+            "radius": 2.0,
+            "capsuleHalfHeight": 0.4000000059604645,
+            "boxHalfExtents": [
+              0.6000000238418579,
+              0.6000000238418579,
+              0.800000011920929
+            ],
+            "fanAngleDegrees": 120.0,
+            "fanHeight": 2.0,
+            "damageMultiplier": 1.75,
+            "hitStopSeconds": 0.07999999821186066,
+            "knockbackForce": 6.5,
+            "isUnblockable": false,
+            "hitVfxPath": "Assets/VFX/Hit_EnemyHeavySlam.json"
+          }
+        },
+        {
+          "name": "SE_Attack_1",
+          "type": "Audio",
+          "startFrame": 59,
+          "endFrame": 66,
+          "audio": {
+            "audioAssetPath": "se_enemy_slam",
+            "volume": 0.9200000166893005
+          }
+        },
+        {
+          "name": "VFX_ImpactBurst",
+          "type": "VFX",
+          "startFrame": 62,
+          "endFrame": 70,
+          "vfx": {
+            "boneName": "root",
+            "localOffset": [
+              0.0,
+              0.4000000059604645,
+              1.399999976158142
+            ],
+            "vfxAssetPath": "Assets/VFX/HitSpark.json",
+            "enableWeaponTrail": false,
+            "trailColor": [
+              1.0,
+              0.3499999940395355,
+              0.11999999731779099,
+              0.8999999761581421
+            ],
+            "trailWidthScale": 1.0,
+            "trailEmissiveIntensity": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "Alpha_DelayClaw",
+      "displayName": "Alpha_DelayClaw",
+      "clipName": "Attack_1",
+      "playbackSpeed": 1.3799999952316284,
+      "windupClipName": "Omen",
+      "windupDuration": 1.0499999523162842,
+      "windupAnimSpeed": 0.6600000262260437,
+      "trackingLockTime": 0.25999999046325684,
+      "recoveryClipName": "Rear_Gap",
+      "recoveryDuration": 1.0499999523162842,
+      "recoveryAnimSpeed": 1.149999976158142,
+      "canCancelByHit": true,
+      "minRange": 0.5,
+      "maxRange": 4.0,
+      "weight": 0.8999999761581421,
+      "cooldown": 3.200000047683716,
+      "frameRate": 60,
+      "totalFrames": 112,
+      "phases": {
+        "windupEndFrame": 59,
+        "activeEndFrame": 72,
+        "stepStartFrame": 54,
+        "stepEndFrame": 69,
+        "stepSpeed": 3.799999952316284,
+        "cancelStartFrame": 90,
+        "cancelEndFrame": 112,
+        "invincibleStartFrame": 0,
+        "invincibleEndFrame": 0
+      },
+      "events": [
+        {
+          "name": "HitBox_main",
+          "type": "HitBox",
+          "startFrame": 60,
+          "endFrame": 70,
+          "hitBox": {
+            "boneName": "root",
+            "attachToBone": false,
+            "shape": "Fan",
+            "localOffset": [
+              0.0,
+              0.699999988079071,
+              0.0
+            ],
+            "radius": 3.4000000953674316,
+            "capsuleHalfHeight": 0.4000000059604645,
+            "boxHalfExtents": [
+              0.6000000238418579,
+              0.6000000238418579,
+              0.800000011920929
+            ],
+            "fanAngleDegrees": 135.0,
+            "fanHeight": 2.0,
+            "damageMultiplier": 1.3799999952316284,
+            "hitStopSeconds": 0.05999999865889549,
+            "knockbackForce": 4.0,
+            "isUnblockable": false,
+            "hitVfxPath": "Assets/VFX/Hit_EnemyClaw.json"
+          }
+        },
+        {
+          "name": "SE_Attack_1",
+          "type": "Audio",
+          "startFrame": 58,
+          "endFrame": 65,
+          "audio": {
+            "audioAssetPath": "se_enemy_claw",
+            "volume": 0.8199999928474426
+          }
+        }
+      ]
+    },
+    {
+      "id": "Alpha_FeralBite",
+      "displayName": "Alpha_FeralBite",
+      "clipName": "Attack_2",
+      "playbackSpeed": 1.159999966621399,
+      "windupClipName": "Omen",
+      "windupDuration": 1.0,
+      "windupAnimSpeed": 0.6800000071525574,
+      "trackingLockTime": 0.2800000011920929,
+      "recoveryClipName": "Rear_Gap",
+      "recoveryDuration": 1.9500000476837158,
+      "recoveryAnimSpeed": 0.75,
+      "canCancelByHit": false,
+      "minRange": 1.0,
+      "maxRange": 5.400000095367432,
+      "weight": 1.149999976158142,
+      "cooldown": 4.800000190734863,
+      "superArmor": true,
+      "enragedOnly": true,
+      "frameRate": 60,
+      "totalFrames": 132,
+      "phases": {
+        "windupEndFrame": 60,
+        "activeEndFrame": 78,
+        "stepStartFrame": 55,
+        "stepEndFrame": 71,
+        "stepSpeed": 6.199999809265137,
+        "cancelStartFrame": 108,
+        "cancelEndFrame": 132,
+        "invincibleStartFrame": 0,
+        "invincibleEndFrame": 0
+      },
+      "events": [
+        {
+          "name": "HitBox_main",
+          "type": "HitBox",
+          "startFrame": 61,
+          "endFrame": 75,
+          "hitBox": {
+            "boneName": "root",
+            "attachToBone": false,
+            "shape": "Sphere",
+            "localOffset": [
+              0.0,
+              1.0,
+              1.7999999523162842
+            ],
+            "radius": 2.0999999046325684,
+            "capsuleHalfHeight": 0.4000000059604645,
+            "boxHalfExtents": [
+              0.6000000238418579,
+              0.6000000238418579,
+              0.800000011920929
+            ],
+            "fanAngleDegrees": 120.0,
+            "fanHeight": 2.0,
+            "damageMultiplier": 2.119999885559082,
+            "hitStopSeconds": 0.07999999821186066,
+            "knockbackForce": 6.5,
+            "isUnblockable": true,
+            "hitVfxPath": "Assets/VFX/Hit_EnemyHeavySlam.json"
+          }
+        },
+        {
+          "name": "SE_Attack_1",
+          "type": "Audio",
+          "startFrame": 59,
+          "endFrame": 66,
+          "audio": {
+            "audioAssetPath": "se_enemy_slam",
+            "volume": 0.9200000166893005
+          }
+        },
+        {
+          "name": "VFX_ImpactBurst",
+          "type": "VFX",
+          "startFrame": 62,
+          "endFrame": 70,
+          "vfx": {
+            "boneName": "root",
+            "localOffset": [
+              0.0,
+              0.4000000059604645,
+              1.399999976158142
+            ],
+            "vfxAssetPath": "Assets/VFX/HitSpark.json",
+            "enableWeaponTrail": false,
+            "trailColor": [
+              1.0,
+              0.20000000298023224,
+              0.11999999731779099,
+              0.949999988079071
+            ],
+            "trailWidthScale": 1.100000023841858,
+            "trailEmissiveIntensity": 1.7000000476837158
+          }
+        }
+      ]
+    }
+  ]
+}

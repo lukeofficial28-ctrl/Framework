@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "environment": {
+    "clearColor": [ 0.04, 0.055, 0.09, 1.0 ],
+    "ambientSky": [ 0.30, 0.38, 0.54 ],
+    "ambientGround": [ 0.11, 0.12, 0.16 ]
+  },
+  "entities": [
+    {
+      "name": "MainCamera",
+      "active": true,
+      "transform": {
+        "position": [ 0.0, 3.0, -7.5 ],
+        "rotation": [ 0.2617994, 0.0, 0.0 ],
+        "scale": [ 1.0, 1.0, 1.0 ]
+      },
+      "camera": {
+        "enabled": true,
+        "fovDegrees": 60.0
+      }
+    },
+    {
+      "name": "PlayerCharacter",
+      "active": true,
+      "transform": {
+        "position": [ 0.0, 0.0, 0.0 ],
+        "rotation": [ 0.0, 0.0, 0.0 ],
+        "scale": [ 1.0, 1.0, 1.0 ]
+      },
+      "meshRenderer": {
+        "enabled": true,
+        "meshAssetPath": "Primitive:Humanoid",
+        "baseColor": [ 1.0, 1.0, 1.0, 1.0 ],
+        "metallic": 0.15,
+        "roughness": 0.45
+      },
+      "animator": {
+        "enabled": true,
+        "activeClipName": "Player_Slash_01"
+      },
+      "combat": {
+        "enabled": true,
+        "team": "Player"
+      }
+    },
+    {
+      "name": "Enemy_Dummy_01",
+      "active": true,
+      "transform": {
+        "position": [ -2.2, 0.0, 3.2 ],
+        "rotation": [ 0.0, 2.70526, 0.0 ],
+        "scale": [ 1.0, 1.0, 1.0 ]
+      },
+      "meshRenderer": {
+        "enabled": true,
+        "meshAssetPath": "Primitive:EnemyHumanoid",
+        "baseColor": [ 1.0, 1.0, 1.0, 1.0 ],
+        "metallic": 0.10,
+        "roughness": 0.55
+      },
+      "animator": {
+        "enabled": true,
+        "activeClipName": "Player_Idle"
+      },
+      "combat": {
+        "enabled": true,
+        "team": "Enemy",
+        "maxHP": 150.0
+      },
+      "enemyAI": {
+        "enabled": true,
+        "canAttack": false,
+        "moveSpeed": 0.0
+      }
+    },
+    {
+      "name": "Enemy_Warrior_01",
+      "active": true,
+      "transform": {
+        "position": [ 2.2, 0.0, 4.2 ],
+        "rotation": [ 0.0, -2.70526, 0.0 ],
+        "scale": [ 1.08, 1.08, 1.08 ]
+      },
+      "meshRenderer": {
+        "enabled": true,
+        "meshAssetPath": "Primitive:EnemyHumanoid",
+        "baseColor": [ 1.0, 1.0, 1.0, 1.0 ],
+        "metallic": 0.10,
+        "roughness": 0.55
+      },
+      "animator": {
+        "enabled": true,
+        "activeClipName": "Player_Idle"
+      },
+      "combat": {
+        "enabled": true,
+        "team": "Enemy"
+      },
+      "enemyAI": {
+        "enabled": true,
+        "canAttack": true
+      }
+    },
+    {
+      "name": "ArenaFloor",
+      "active": true,
+      "transform": {
+        "position": [ 0.0, -0.015, 0.0 ],
+        "rotation": [ 0.0, 0.0, 0.0 ],
+        "scale": [ 4.0, 1.0, 4.0 ]
+      },
+      "meshRenderer": {
+        "enabled": true,
+        "meshAssetPath": "Primitive:Plane",
+        "baseColor": [ 0.055, 0.064, 0.080, 1.0 ],
+        "metallic": 0.02,
+        "roughness": 0.94
+      }
+    },
+    {
+      "name": "DirectionalLight",
+      "active": true,
+      "transform": {
+        "position": [ 0.0, 6.0, 0.0 ],
+        "rotation": [ 0.8726646, -0.6108652, 0.0 ],
+        "scale": [ 1.0, 1.0, 1.0 ]
+      },
+      "directionalLight": {
+        "enabled": true,
+        "color": [ 1.0, 0.96, 0.90 ],
+        "intensity": 1.6
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "name": "vfx_slash_trail",
+  "spawnCount": 12,
+  "spawnRatePerSec": 0.0,
+  "lifetimeMin": 0.14,
+  "lifetimeMax": 0.28,
+  "speedMin": 2.2,
+  "speedMax": 5.6,
+  "gravity": -2.2,
+  "drag": 2.8,
+  "startSize": 0.065,
+  "endSize": 0.012,
+  "startColor": [0.30, 0.86, 1.0, 0.85],
+  "endColor": [0.12, 0.42, 0.95, 0.0],
+  "emissiveMultiplier": 1.35,
+  "additiveBlend": true,
+  "dissolveStrength": 0.85
+}

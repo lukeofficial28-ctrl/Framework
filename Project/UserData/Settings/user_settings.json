@@ -1,0 +1,13 @@
+{
+  "masterVolume": 0.30000001192092896,
+  "bgmVolume": 0.17069999873638153,
+  "seVolume": 0.17890000343322754,
+  "ambientVolume": 0.6499999761581421,
+  "cameraSensitivity": 3.5,
+  "invertCameraX": false,
+  "invertCameraY": false,
+  "autoSwitchLockOn": true,
+  "fullscreen": false,
+  "exposure": 1.0499999523162842,
+  "bloomIntensity": 0.6951000094413757
+}

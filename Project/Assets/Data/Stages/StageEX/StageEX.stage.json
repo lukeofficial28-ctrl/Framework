@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "stageId": "StageEX",
+  "displayName": "EX STAGE - ABYSS CORE",
+  "bgmKey": "bgm_boss",
+  "environmentFile": "Assets/Data/Stages/StageEX/StageEX.environment.json",
+  "missionsFile": "Assets/Data/Stages/StageEX/StageEX.missions.json",
+  "playerCharacter": "Player",
+  "playerSpawn": [0.0, 0.0, -10.0],
+  "playerYawDeg": 0.0,
+  "cameraSpawnPos": [0.0, 4.2, -17.5],
+  "cameraSpawnLook": [0.0, 3.2, 10.0]
+}

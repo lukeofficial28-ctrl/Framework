@@ -1,0 +1,4216 @@
+{
+    "schemaVersion":  1,
+    "clearColor":  [
+                       0.04,
+                       0.055,
+                       0.09,
+                       1
+                   ],
+    "ambientSky":  [
+                       0.3,
+                       0.38,
+                       0.54
+                   ],
+    "ambientGround":  [
+                          0.11,
+                          0.12,
+                          0.16
+                      ],
+    "lights":  [
+                   {
+                       "name":  "Directional Light",
+                       "type":  "Directional",
+                       "position":  [
+                                        0,
+                                        40,
+                                        60
+                                    ],
+                       "rotation":  [
+                                        0.83777,
+                                        -0.4887,
+                                        0
+                                    ],
+                       "color":  [
+                                     0.76,
+                                     0.86,
+                                     1
+                                 ],
+                       "intensity":  1.12,
+                       "radius":  20
+                   },
+                   {
+                       "name":  "PointLight_Ground1",
+                       "type":  "Point",
+                       "position":  [
+                                        0,
+                                        5.5,
+                                        0
+                                    ],
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "color":  [
+                                     1,
+                                     0.78,
+                                     0.5
+                                 ],
+                       "intensity":  1.2,
+                       "radius":  26
+                   },
+                   {
+                       "name":  "PointLight_Stairs1",
+                       "type":  "Point",
+                       "position":  [
+                                        0,
+                                        4,
+                                        23
+                                    ],
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "color":  [
+                                     0.95,
+                                     0.7,
+                                     0.4
+                                 ],
+                       "intensity":  1.45,
+                       "radius":  20
+                   },
+                   {
+                       "name":  "PointLight_Ground2",
+                       "type":  "Point",
+                       "position":  [
+                                        0,
+                                        6,
+                                        45
+                                    ],
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "color":  [
+                                     1,
+                                     0.78,
+                                     0.48
+                                 ],
+                       "intensity":  1.6,
+                       "radius":  28
+                   },
+                   {
+                       "name":  "PointLight_Stairs2",
+                       "type":  "Point",
+                       "position":  [
+                                        8,
+                                        6.5,
+                                        70
+                                    ],
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "color":  [
+                                     0.95,
+                                     0.68,
+                                     0.38
+                                 ],
+                       "intensity":  1.45,
+                       "radius":  22
+                   },
+                   {
+                       "name":  "PointLight_Ground3",
+                       "type":  "Point",
+                       "position":  [
+                                        10,
+                                        8.5,
+                                        93
+                                    ],
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "color":  [
+                                     1,
+                                     0.75,
+                                     0.45
+                                 ],
+                       "intensity":  1.6,
+                       "radius":  28
+                   },
+                   {
+                       "name":  "PointLight_Stairs3",
+                       "type":  "Point",
+                       "position":  [
+                                        10,
+                                        10,
+                                        105
+                                    ],
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "color":  [
+                                     0.95,
+                                     0.65,
+                                     0.35
+                                 ],
+                       "intensity":  1.5,
+                       "radius":  24
+                   },
+                   {
+                       "name":  "PointLight_Ground4",
+                       "type":  "Point",
+                       "position":  [
+                                        12.5,
+                                        12,
+                                        125
+                                    ],
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "color":  [
+                                     0.9,
+                                     0.75,
+                                     1
+                                 ],
+                       "intensity":  1.85,
+                       "radius":  36
+                   },
+                   {
+                       "position":  [
+                                        5.8,
+                                        1.8,
+                                        5
+                                    ],
+                       "name":  "FireLight_A1_Rubble",
+                       "color":  [
+                                     1,
+                                     0.42,
+                                     0.12
+                                 ],
+                       "radius":  15,
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "type":  "Point",
+                       "intensity":  2.1
+                   },
+                   {
+                       "position":  [
+                                        -9.8,
+                                        3,
+                                        -7.8
+                                    ],
+                       "name":  "SparkLight_A1_Pylon",
+                       "color":  [
+                                     0.28,
+                                     0.85,
+                                     1
+                                 ],
+                       "radius":  14,
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "type":  "Point",
+                       "intensity":  1.7
+                   },
+                   {
+                       "position":  [
+                                        -6,
+                                        5,
+                                        36.8
+                                    ],
+                       "name":  "FireLight_A2_Rubble",
+                       "color":  [
+                                     1,
+                                     0.38,
+                                     0.1
+                                 ],
+                       "radius":  16,
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "type":  "Point",
+                       "intensity":  2.2
+                   },
+                   {
+                       "position":  [
+                                        9.8,
+                                        6.2,
+                                        24
+                                    ],
+                       "name":  "SparkLight_A2_Pylon",
+                       "color":  [
+                                     0.26,
+                                     0.86,
+                                     1
+                                 ],
+                       "radius":  15,
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "type":  "Point",
+                       "intensity":  1.8
+                   },
+                   {
+                       "position":  [
+                                        33.6,
+                                        8.2,
+                                        66
+                                    ],
+                       "name":  "FireLight_A3_Rubble",
+                       "color":  [
+                                     1,
+                                     0.4,
+                                     0.12
+                                 ],
+                       "radius":  16,
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "type":  "Point",
+                       "intensity":  2.3
+                   },
+                   {
+                       "position":  [
+                                        15.2,
+                                        10,
+                                        93.2
+                                    ],
+                       "name":  "FireLight_A4_Boss",
+                       "color":  [
+                                     1,
+                                     0.34,
+                                     0.14
+                                 ],
+                       "radius":  18,
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "type":  "Point",
+                       "intensity":  2.6
+                   },
+                   {
+                       "position":  [
+                                        1.2,
+                                        11.4,
+                                        80.2
+                                    ],
+                       "name":  "SparkLight_A4_Boss",
+                       "color":  [
+                                     0.32,
+                                     0.82,
+                                     1
+                                 ],
+                       "radius":  16,
+                       "rotation":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                       "type":  "Point",
+                       "intensity":  2
+                   }
+               ],
+    "props":  [
+                  {
+                      "name":  "Ground_1",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Ground/Ground.gltf",
+                      "position":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.35,
+                                    1,
+                                    0.35
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Stairs1",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Aisle/Aisle_02/Aisle_2.gltf",
+                      "position":  [
+                                       0,
+                                       0.6,
+                                       14.1685
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    3.5,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Stairs2",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Aisle/Aisle_02/Aisle_2.gltf",
+                      "position":  [
+                                       0,
+                                       2.2328,
+                                       16.7176
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    3.5,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Ground_2",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Ground/Ground.gltf",
+                      "position":  [
+                                       0,
+                                       3.2292,
+                                       31.6831
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.35,
+                                    1,
+                                    0.35
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Stairs3",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Aisle/Aisle_03/Aisle_3.gltf",
+                      "position":  [
+                                       11.7325,
+                                       2.2306,
+                                       33.6133
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       1.5708,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.4,
+                                    1,
+                                    1.4
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Stairs4",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Aisle/Aisle_01/Aisle_1.gltf",
+                      "position":  [
+                                       27.8118,
+                                       2.2263,
+                                       33.6103
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       1.5708,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.4,
+                                    1,
+                                    1.4
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Stairs5",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Aisle/Aisle_02/Aisle_2.gltf",
+                      "position":  [
+                                       32.2925,
+                                       3.8636,
+                                       42.6458
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.4,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Stairs6",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Aisle/Aisle_02/Aisle_2.gltf",
+                      "position":  [
+                                       32.2924,
+                                       5.4944,
+                                       45.4868
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.4,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Ground_3",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Ground/Ground.gltf",
+                      "position":  [
+                                       39.2268,
+                                       6.4973,
+                                       60.425
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.35,
+                                    1,
+                                    0.35
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Stairs7",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Aisle/Aisle_03/Aisle_3.gltf",
+                      "position":  [
+                                       27.498,
+                                       5.5053,
+                                       60.9305
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -1.5708,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.4,
+                                    1,
+                                    1.4
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Stairs8",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Aisle/Aisle_01/Aisle_1.gltf",
+                      "position":  [
+                                       6.9493,
+                                       5.5058,
+                                       65.4143
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       3.14159,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.4,
+                                    1,
+                                    1.4
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Stairs9",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Aisle/Aisle_02/Aisle_2.gltf",
+                      "position":  [
+                                       6.9491,
+                                       7.1468,
+                                       70.9376
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.4,
+                                    1,
+                                    1.4
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "Ground_4",
+                      "modelPath":  "Assets/Art/Environments/Stage1/Ground/Ground.gltf",
+                      "position":  [
+                                       8.8059,
+                                       8.1634,
+                                       87.7112
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.35,
+                                    1,
+                                    0.35
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  true
+                  },
+                  {
+                      "name":  "House_1",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_01/SM_Destroyed_Skyscraper_01.gltf",
+                      "position":  [
+                                       -21.0093,
+                                       -10,
+                                       1.2784
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_2",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_02/SM_Destroyed_Skyscraper_03.gltf",
+                      "position":  [
+                                       -21.9881,
+                                       -10,
+                                       -19.7729
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_3",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_03/SM_Destroyed_Skyscraper_10.gltf",
+                      "position":  [
+                                       -4.0676,
+                                       -10,
+                                       -21.4932
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_4",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_04/SM_Destroyed_Skyscraper_15.gltf",
+                      "position":  [
+                                       14.4526,
+                                       -10,
+                                       -21.8928
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_5",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_05/SM_Destroyed_Skyscraper_13.gltf",
+                      "position":  [
+                                       19.4661,
+                                       0,
+                                       -4.0688
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_6",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_03/SM_Destroyed_Skyscraper_10.gltf",
+                      "position":  [
+                                       23.0021,
+                                       -10,
+                                       13.17
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_7",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_01/SM_Destroyed_Skyscraper_01.gltf",
+                      "position":  [
+                                       -20.6433,
+                                       -5.1452,
+                                       16.3482
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_8",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_02/SM_Destroyed_Skyscraper_03.gltf",
+                      "position":  [
+                                       -20.732,
+                                       -10,
+                                       36.2382
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_9",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_01/SM_Destroyed_Skyscraper_01.gltf",
+                      "position":  [
+                                       -18.9541,
+                                       -10,
+                                       52.578
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_10",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_02/SM_Destroyed_Skyscraper_03.gltf",
+                      "position":  [
+                                       1.0429,
+                                       -6.05,
+                                       48.968
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       1.5708,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.35,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_11",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_03/SM_Destroyed_Skyscraper_10.gltf",
+                      "position":  [
+                                       21.128,
+                                       -10,
+                                       41.2869
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.56,
+                                    1,
+                                    0.35
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_12",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_03/SM_Destroyed_Skyscraper_10.gltf",
+                      "position":  [
+                                       21.089,
+                                       -10,
+                                       26.2405
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.56,
+                                    1,
+                                    0.35
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_13",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_02/SM_Destroyed_Skyscraper_03.gltf",
+                      "position":  [
+                                       33.7648,
+                                       0,
+                                       23.7817
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.56,
+                                    1,
+                                    0.35
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_14",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_03/SM_Destroyed_Skyscraper_10.gltf",
+                      "position":  [
+                                       45.6972,
+                                       0,
+                                       38.5598
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_15",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_02/SM_Destroyed_Skyscraper_03.gltf",
+                      "position":  [
+                                       60.223,
+                                       -0.5064,
+                                       59.1013
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_16",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_05/SM_Destroyed_Skyscraper_13.gltf",
+                      "position":  [
+                                       54.3069,
+                                       0,
+                                       80.4638
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.14,
+                                    1,
+                                    0.7
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_17",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_05/SM_Destroyed_Skyscraper_13.gltf",
+                      "position":  [
+                                       39.6664,
+                                       -4.7303,
+                                       80.63
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       1.5708,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    1.05
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_18",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_01/SM_Destroyed_Skyscraper_01.gltf",
+                      "position":  [
+                                       20.6171,
+                                       -3.1621,
+                                       51.7827
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.49,
+                                    1,
+                                    0.56
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_19",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_01/SM_Destroyed_Skyscraper_01.gltf",
+                      "position":  [
+                                       17.8543,
+                                       -1.6,
+                                       69.4949
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.49
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_20",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_05/SM_Destroyed_Skyscraper_13.gltf",
+                      "position":  [
+                                       -2.6554,
+                                       0,
+                                       64.2812
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    0.77
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_21",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_05/SM_Destroyed_Skyscraper_13.gltf",
+                      "position":  [
+                                       -10.5686,
+                                       0,
+                                       93.4018
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    1.435
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_22",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_05/SM_Destroyed_Skyscraper_13.gltf",
+                      "position":  [
+                                       10.7159,
+                                       -6.029,
+                                       107.2561
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       1.5708,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.7,
+                                    1,
+                                    1.19
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "House_23",
+                      "modelPath":  "Assets/Art/Environments/Stage1/BrokenTown/Building_05/SM_Destroyed_Skyscraper_13.gltf",
+                      "position":  [
+                                       23.5953,
+                                       -3.75,
+                                       87.1401
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.14,
+                                    1,
+                                    1.12
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false
+                  },
+                  {
+                      "name":  "Cover_A1_Pillar_W",
+                      "modelPath":  "Primitive:RuinedPillar",
+                      "position":  [
+                                       -6.2,
+                                       0,
+                                       -2.5
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.2,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A1_Pillar_E",
+                      "modelPath":  "Primitive:RuinedPillar",
+                      "position":  [
+                                       6.2,
+                                       0,
+                                       -2.5
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.3,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A1_Barricade_NW",
+                      "modelPath":  "Primitive:ConcreteBarricade",
+                      "position":  [
+                                       -5.6,
+                                       0,
+                                       5.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.35,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A1_Rubble_NE",
+                      "modelPath":  "Primitive:RubbleBlock",
+                      "position":  [
+                                       5.8,
+                                       0,
+                                       5
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.45,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A2_Barricade_SW",
+                      "modelPath":  "Primitive:ConcreteBarricade",
+                      "position":  [
+                                       -5.8,
+                                       3.2292,
+                                       26.8
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.28,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A2_Pillar_SE",
+                      "modelPath":  "Primitive:RuinedPillar",
+                      "position":  [
+                                       5.6,
+                                       3.2292,
+                                       26.8
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.2,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A2_Rubble_NW",
+                      "modelPath":  "Primitive:RubbleBlock",
+                      "position":  [
+                                       -6,
+                                       3.2292,
+                                       36.8
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.5,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A2_Barricade_NE",
+                      "modelPath":  "Primitive:ConcreteBarricade",
+                      "position":  [
+                                       5.4,
+                                       3.2292,
+                                       38.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.35,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A3_Pillar_SW",
+                      "modelPath":  "Primitive:RuinedPillar",
+                      "position":  [
+                                       33.2,
+                                       6.4973,
+                                       55.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.15,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A3_Barricade_SE",
+                      "modelPath":  "Primitive:ConcreteBarricade",
+                      "position":  [
+                                       45,
+                                       6.4973,
+                                       55.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.3,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A3_Rubble_NW",
+                      "modelPath":  "Primitive:RubbleBlock",
+                      "position":  [
+                                       33.6,
+                                       6.4973,
+                                       66
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.4,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A3_Pillar_NE",
+                      "modelPath":  "Primitive:RuinedPillar",
+                      "position":  [
+                                       45.4,
+                                       6.4973,
+                                       65.6
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.25,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A4_Pillar_SW",
+                      "modelPath":  "Primitive:RuinedPillar",
+                      "position":  [
+                                       2.2,
+                                       8.1634,
+                                       82.6
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.2,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A4_Pillar_SE",
+                      "modelPath":  "Primitive:RuinedPillar",
+                      "position":  [
+                                       15.4,
+                                       8.1634,
+                                       82.6
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.2,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A4_Barricade_NW",
+                      "modelPath":  "Primitive:ConcreteBarricade",
+                      "position":  [
+                                       2.4,
+                                       8.1634,
+                                       93.4
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.35,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "Cover_A4_Rubble_NE",
+                      "modelPath":  "Primitive:RubbleBlock",
+                      "position":  [
+                                       15.2,
+                                       8.1634,
+                                       93.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.35,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.86,
+                      "metallic":  0.14,
+                      "weathering":  0.88
+                  },
+                  {
+                      "name":  "RuinPylon_A1_SW",
+                      "modelPath":  "Primitive:BrokenConduitPylon",
+                      "position":  [
+                                       -10.2,
+                                       0,
+                                       -8.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.45,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.62,
+                      "metallic":  0.48,
+                      "weathering":  0.72
+                  },
+                  {
+                      "name":  "RuinPylon_A1_NE",
+                      "modelPath":  "Primitive:BrokenConduitPylon",
+                      "position":  [
+                                       10.4,
+                                       0,
+                                       8.6
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -2.1,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.62,
+                      "metallic":  0.48,
+                      "weathering":  0.72
+                  },
+                  {
+                      "name":  "RuinPylon_A2_SE",
+                      "modelPath":  "Primitive:BrokenConduitPylon",
+                      "position":  [
+                                       10.2,
+                                       3.2292,
+                                       23.6
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.85,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.62,
+                      "metallic":  0.48,
+                      "weathering":  0.72
+                  },
+                  {
+                      "name":  "RuinPylon_A2_NW",
+                      "modelPath":  "Primitive:BrokenConduitPylon",
+                      "position":  [
+                                       -10.4,
+                                       3.2292,
+                                       41.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       1.25,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.62,
+                      "metallic":  0.48,
+                      "weathering":  0.72
+                  },
+                  {
+                      "name":  "RuinPylon_A3_SW",
+                      "modelPath":  "Primitive:BrokenConduitPylon",
+                      "position":  [
+                                       29.8,
+                                       6.4973,
+                                       51.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.6,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.62,
+                      "metallic":  0.48,
+                      "weathering":  0.72
+                  },
+                  {
+                      "name":  "RuinPylon_A3_NE",
+                      "modelPath":  "Primitive:BrokenConduitPylon",
+                      "position":  [
+                                       49.4,
+                                       6.4973,
+                                       69.8
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -2.4,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.62,
+                      "metallic":  0.48,
+                      "weathering":  0.72
+                  },
+                  {
+                      "name":  "RuinPylon_A4_SW",
+                      "modelPath":  "Primitive:BrokenConduitPylon",
+                      "position":  [
+                                       1,
+                                       8.1634,
+                                       79.8
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.4,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.62,
+                      "metallic":  0.48,
+                      "weathering":  0.72
+                  },
+                  {
+                      "name":  "RuinPylon_A4_NE",
+                      "modelPath":  "Primitive:BrokenConduitPylon",
+                      "position":  [
+                                       18.2,
+                                       8.1634,
+                                       96.6
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -2.25,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  true,
+                      "meshCollider":  false,
+                      "roughness":  0.62,
+                      "metallic":  0.48,
+                      "weathering":  0.72
+                  },
+                  {
+                      "name":  "DebrisField_A1_01",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       -3.8,
+                                       0,
+                                       -7.4
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.4,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.15,
+                                    1,
+                                    1.15
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A1_02",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       4.6,
+                                       0,
+                                       -6.8
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -1.1,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A1_03",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       -8.4,
+                                       0,
+                                       1.6
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       1.9,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.25,
+                                    1,
+                                    1.25
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A1_04",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       7.8,
+                                       0,
+                                       2.4
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.5,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.1,
+                                    1,
+                                    1.1
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A1_05",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       -3.2,
+                                       0,
+                                       9.6
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.8,
+                                       0
+                                   ],
+                      "scale":  [
+                                    0.95,
+                                    1,
+                                    0.95
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A2_01",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       -8.5,
+                                       3.2292,
+                                       31.4
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.6,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.2,
+                                    1,
+                                    1.2
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A2_02",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       8.2,
+                                       3.2292,
+                                       32
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -1.4,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.15,
+                                    1,
+                                    1.15
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A2_03",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       0.4,
+                                       3.2292,
+                                       23.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       2.2,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1,
+                                    1,
+                                    1
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A3_01",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       38.8,
+                                       6.4973,
+                                       52.4
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.3,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.15,
+                                    1,
+                                    1.15
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A3_02",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       48.2,
+                                       6.4973,
+                                       60.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -0.9,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.25,
+                                    1,
+                                    1.25
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A3_03",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       39.4,
+                                       6.4973,
+                                       68.8
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       1.5,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.1,
+                                    1,
+                                    1.1
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A4_01",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       8.6,
+                                       8.1634,
+                                       80.4
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       0.5,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.2,
+                                    1,
+                                    1.2
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A4_02",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       0.4,
+                                       8.1634,
+                                       88.2
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       -1.2,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.3,
+                                    1,
+                                    1.3
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  },
+                  {
+                      "name":  "DebrisField_A4_03",
+                      "modelPath":  "Primitive:ShatteredDebrisField",
+                      "position":  [
+                                       17.4,
+                                       8.1634,
+                                       87.6
+                                   ],
+                      "rotation":  [
+                                       0,
+                                       2,
+                                       0
+                                   ],
+                      "scale":  [
+                                    1.25,
+                                    1,
+                                    1.25
+                                ],
+                      "castShadow":  false,
+                      "meshCollider":  false,
+                      "roughness":  0.88,
+                      "metallic":  0.16,
+                      "weathering":  0.9
+                  }
+              ],
+    "boxColliders":  [
+                         {
+                             "name":  "Blue_Area1_South_Wall",
+                             "position":  [
+                                              0,
+                                              5,
+                                              -13.5
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 14,
+                                                 5,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.62,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "Blue_Area1_West_Wall",
+                             "position":  [
+                                              -13.5,
+                                              5,
+                                              0
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.5,
+                                                 5,
+                                                 14
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.62,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "Blue_Area1_East_Wall",
+                             "position":  [
+                                              13.5,
+                                              5,
+                                              0
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.5,
+                                                 5,
+                                                 14
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.62,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area1_North_Corner_West",
+                             "position":  [
+                                              -9.1,
+                                              5,
+                                              12.6
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 4.4,
+                                                 5,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area1_North_Corner_East",
+                             "position":  [
+                                              9.1,
+                                              5,
+                                              12.6
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 4.4,
+                                                 5,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area2_South_Corner_West",
+                             "position":  [
+                                              -9.1,
+                                              7,
+                                              18.8
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 4.4,
+                                                 4,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area2_South_Corner_East",
+                             "position":  [
+                                              9.1,
+                                              7,
+                                              18.8
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 4.4,
+                                                 4,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "Blue_Area2_West_Wall",
+                             "position":  [
+                                              -13.5,
+                                              7,
+                                              31.7
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.5,
+                                                 4,
+                                                 13.25
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.62,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "Blue_Area2_North_Wall",
+                             "position":  [
+                                              0,
+                                              7,
+                                              45.2
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 14,
+                                                 4,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.62,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area2_East_Corner_North",
+                             "position":  [
+                                              13.5,
+                                              7,
+                                              40.6
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.5,
+                                                 4,
+                                                 4.6
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area2_East_Corner_South",
+                             "position":  [
+                                              13.5,
+                                              7,
+                                              25.1
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.5,
+                                                 4,
+                                                 6.4
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area3_South_Corner_East",
+                             "position":  [
+                                              43.75,
+                                              10,
+                                              47
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 9.25,
+                                                 4,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area3_South_Corner_West",
+                             "position":  [
+                                              28,
+                                              10,
+                                              47
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 2,
+                                                 4,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "Blue_Area3_East_Wall",
+                             "position":  [
+                                              52.8,
+                                              10,
+                                              60.43
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.5,
+                                                 4,
+                                                 13.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.62,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "Blue_Area3_North_Wall",
+                             "position":  [
+                                              39.23,
+                                              10,
+                                              74
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 13.5,
+                                                 4,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.62,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area3_West_Corner_North",
+                             "position":  [
+                                              25.6,
+                                              10,
+                                              68.6
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.5,
+                                                 4,
+                                                 5.4
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area3_West_Corner_South",
+                             "position":  [
+                                              25.6,
+                                              10,
+                                              52.75
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.5,
+                                                 4,
+                                                 5.75
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area4_South_Corner_West",
+                             "position":  [
+                                              0,
+                                              11.5,
+                                              74.2
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 4.5,
+                                                 4,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "White_Area4_South_Corner_East",
+                             "position":  [
+                                              15.75,
+                                              11.5,
+                                              74.2
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 6.25,
+                                                 4,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.68,
+                                           0.84,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "Blue_Area4_West_Wall",
+                             "position":  [
+                                              -4.8,
+                                              11.5,
+                                              87.71
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.5,
+                                                 4,
+                                                 13.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.62,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "Blue_Area4_North_Wall",
+                             "position":  [
+                                              8.81,
+                                              11.5,
+                                              101.3
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 13.5,
+                                                 4,
+                                                 0.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.62,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "Blue_Area4_East_Wall",
+                             "position":  [
+                                              22.4,
+                                              11.5,
+                                              87.71
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.5,
+                                                 4,
+                                                 13.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.62,
+                                           1
+                                       ]
+                         },
+                         {
+                             "name":  "Green_Bridge1_Rail_West",
+                             "position":  [
+                                              -4.7,
+                                              4,
+                                              15.7
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.4,
+                                                 4,
+                                                 3.1
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.9,
+                                           0.58
+                                       ]
+                         },
+                         {
+                             "name":  "Green_Bridge1_Rail_East",
+                             "position":  [
+                                              4.7,
+                                              4,
+                                              15.7
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.4,
+                                                 4,
+                                                 3.1
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.9,
+                                           0.58
+                                       ]
+                         },
+                         {
+                             "name":  "Green_Bridge2_Walkway_Rail_North",
+                             "position":  [
+                                              21.75,
+                                              6,
+                                              36
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 8.25,
+                                                 5,
+                                                 0.4
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.9,
+                                           0.58
+                                       ]
+                         },
+                         {
+                             "name":  "Green_Bridge2_Walkway_Rail_South",
+                             "position":  [
+                                              24,
+                                              6,
+                                              31.5
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 10.5,
+                                                 5,
+                                                 0.4
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.9,
+                                           0.58
+                                       ]
+                         },
+                         {
+                             "name":  "Green_Bridge2_Stairs_Rail_West",
+                             "position":  [
+                                              30,
+                                              6,
+                                              41.5
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.4,
+                                                 5,
+                                                 5.5
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.9,
+                                           0.58
+                                       ]
+                         },
+                         {
+                             "name":  "Green_Bridge2_Stairs_Rail_East",
+                             "position":  [
+                                              34.5,
+                                              6,
+                                              39.25
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.4,
+                                                 5,
+                                                 7.75
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.9,
+                                           0.58
+                                       ]
+                         },
+                         {
+                             "name":  "Green_Bridge3_Walkway_Rail_North",
+                             "position":  [
+                                              17.33,
+                                              9,
+                                              62.94
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 8.77,
+                                                 4,
+                                                 0.4
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.9,
+                                           0.58
+                                       ]
+                         },
+                         {
+                             "name":  "Green_Bridge3_Walkway_Rail_South",
+                             "position":  [
+                                              15.32,
+                                              9,
+                                              58.92
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 10.78,
+                                                 4,
+                                                 0.4
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.9,
+                                           0.58
+                                       ]
+                         },
+                         {
+                             "name":  "Green_Bridge3_Stairs_Rail_West",
+                             "position":  [
+                                              4.94,
+                                              9,
+                                              66.36
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.4,
+                                                 4,
+                                                 7.84
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.9,
+                                           0.58
+                                       ]
+                         },
+                         {
+                             "name":  "Green_Bridge3_Stairs_Rail_East",
+                             "position":  [
+                                              8.96,
+                                              9,
+                                              68.37
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.4,
+                                                 4,
+                                                 5.83
+                                             ],
+                             "visibleEnergyWall":  true,
+                             "color":  [
+                                           0.18,
+                                           0.9,
+                                           0.58
+                                       ]
+                         },
+                         {
+                             "name":  "Cover_A1_Pillar_W_Col",
+                             "position":  [
+                                              -6.2,
+                                              1.75,
+                                              -2.5
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0.2,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.95,
+                                                 1.75,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A1_Pillar_E_Col",
+                             "position":  [
+                                              6.2,
+                                              1.75,
+                                              -2.5
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              -0.3,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.95,
+                                                 1.75,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A1_Barricade_NW_Col",
+                             "position":  [
+                                              -5.6,
+                                              0.72,
+                                              5.2
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0.35,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 1.62,
+                                                 0.72,
+                                                 0.56
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A1_Rubble_NE_Col",
+                             "position":  [
+                                              5.8,
+                                              0.65,
+                                              5
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              -0.45,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 1.22,
+                                                 0.65,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A2_Barricade_SW_Col",
+                             "position":  [
+                                              -5.8,
+                                              3.9492,
+                                              26.8
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0.28,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 1.62,
+                                                 0.72,
+                                                 0.56
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A2_Pillar_SE_Col",
+                             "position":  [
+                                              5.6,
+                                              4.9792,
+                                              26.8
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              -0.2,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.95,
+                                                 1.75,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A2_Rubble_NW_Col",
+                             "position":  [
+                                              -6,
+                                              3.8792,
+                                              36.8
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0.5,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 1.22,
+                                                 0.65,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A2_Barricade_NE_Col",
+                             "position":  [
+                                              5.4,
+                                              3.9492,
+                                              38.2
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              -0.35,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 1.62,
+                                                 0.72,
+                                                 0.56
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A3_Pillar_SW_Col",
+                             "position":  [
+                                              33.2,
+                                              8.2473,
+                                              55.2
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0.15,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.95,
+                                                 1.75,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A3_Barricade_SE_Col",
+                             "position":  [
+                                              45,
+                                              7.2173,
+                                              55.2
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              -0.3,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 1.62,
+                                                 0.72,
+                                                 0.56
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A3_Rubble_NW_Col",
+                             "position":  [
+                                              33.6,
+                                              7.1473,
+                                              66
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0.4,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 1.22,
+                                                 0.65,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A3_Pillar_NE_Col",
+                             "position":  [
+                                              45.4,
+                                              8.2473,
+                                              65.6
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              -0.25,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.95,
+                                                 1.75,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A4_Pillar_SW_Col",
+                             "position":  [
+                                              2.2,
+                                              9.9134,
+                                              82.6
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0.2,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.95,
+                                                 1.75,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A4_Pillar_SE_Col",
+                             "position":  [
+                                              15.4,
+                                              9.9134,
+                                              82.6
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              -0.2,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 0.95,
+                                                 1.75,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A4_Barricade_NW_Col",
+                             "position":  [
+                                              2.4,
+                                              8.8834,
+                                              93.4
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              -0.35,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 1.62,
+                                                 0.72,
+                                                 0.56
+                                             ],
+                             "visibleEnergyWall":  false
+                         },
+                         {
+                             "name":  "Cover_A4_Rubble_NE_Col",
+                             "position":  [
+                                              15.2,
+                                              8.8134,
+                                              93.2
+                                          ],
+                             "rotation":  [
+                                              0,
+                                              0.35,
+                                              0
+                                          ],
+                             "scale":  [
+                                           1,
+                                           1,
+                                           1
+                                       ],
+                             "centerOffset":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                             "halfExtents":  [
+                                                 1.22,
+                                                 0.65,
+                                                 0.95
+                                             ],
+                             "visibleEnergyWall":  false
+                         }
+                     ],
+    "barriers":  [
+                     {
+                         "name":  "Red_Barrier_1A",
+                         "barrierId":  "Barrier_1A",
+                         "initialLocked":  true,
+                         "position":  [
+                                          0,
+                                          4,
+                                          12.6
+                                      ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "size":  [
+                                      9.4,
+                                      9,
+                                      0.8
+                                  ],
+                         "color":  [
+                                       4.5,
+                                       1.8,
+                                       0.2
+                                   ]
+                     },
+                     {
+                         "name":  "Orange_Barrier_1B",
+                         "barrierId":  "Barrier_1B",
+                         "initialLocked":  false,
+                         "position":  [
+                                          0,
+                                          4.5,
+                                          18.8
+                                      ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "size":  [
+                                      9.4,
+                                      10,
+                                      0.8
+                                  ],
+                         "color":  [
+                                       4.5,
+                                       0.5,
+                                       0.2
+                                   ]
+                     },
+                     {
+                         "name":  "Magenta_Barrier_2A",
+                         "barrierId":  "Barrier_2A",
+                         "initialLocked":  false,
+                         "position":  [
+                                          13.5,
+                                          6.5,
+                                          33.75
+                                      ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "size":  [
+                                      0.8,
+                                      13,
+                                      4.5
+                                  ],
+                         "color":  [
+                                       4.5,
+                                       0.5,
+                                       0.2
+                                   ]
+                     },
+                     {
+                         "name":  "Purple_Barrier_2B",
+                         "barrierId":  "Barrier_2B",
+                         "initialLocked":  false,
+                         "position":  [
+                                          32.25,
+                                          7.5,
+                                          47
+                                      ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "size":  [
+                                      4.5,
+                                      14,
+                                      0.8
+                                  ],
+                         "color":  [
+                                       0.3,
+                                       4.5,
+                                       0.8
+                                   ]
+                     },
+                     {
+                         "name":  "Gold_Barrier_3A",
+                         "barrierId":  "Barrier_3A",
+                         "initialLocked":  false,
+                         "position":  [
+                                          25.6,
+                                          8.5,
+                                          60.93
+                                      ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "size":  [
+                                      0.8,
+                                      10,
+                                      4.5
+                                  ],
+                         "color":  [
+                                       0.3,
+                                       4.5,
+                                       0.8
+                                   ]
+                     },
+                     {
+                         "name":  "Lime_Barrier_3B",
+                         "barrierId":  "Barrier_3B",
+                         "initialLocked":  false,
+                         "position":  [
+                                          7,
+                                          8.5,
+                                          74.2
+                                      ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "size":  [
+                                      5,
+                                      10,
+                                      0.8
+                                  ],
+                         "color":  [
+                                       0.4,
+                                       1.8,
+                                       4.5
+                                   ]
+                     }
+                 ],
+    "ambientVfx":  [
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_fire_glow.json",
+                           "name":  "Vfx_A1_Fire",
+                           "intervalSec":  0.32,
+                           "direction":  [
+                                             0,
+                                             1,
+                                             0
+                                         ],
+                           "activeRange":  40,
+                           "position":  [
+                                            5.8,
+                                            0.85,
+                                            5
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_smoke_plume.json",
+                           "name":  "Vfx_A1_Smoke",
+                           "intervalSec":  0.68,
+                           "direction":  [
+                                             0.25,
+                                             1,
+                                             0.1
+                                         ],
+                           "activeRange":  48,
+                           "position":  [
+                                            5.8,
+                                            1.25,
+                                            5
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_embers.json",
+                           "name":  "Vfx_A1_Embers_W",
+                           "intervalSec":  0.58,
+                           "direction":  [
+                                             0.2,
+                                             1,
+                                             0.1
+                                         ],
+                           "activeRange":  38,
+                           "position":  [
+                                            -6.2,
+                                            0.9,
+                                            -2.5
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_smoke_plume.json",
+                           "name":  "Vfx_A1_Smoke_NW",
+                           "intervalSec":  0.95,
+                           "direction":  [
+                                             0.2,
+                                             1,
+                                             0.15
+                                         ],
+                           "activeRange":  45,
+                           "position":  [
+                                            -5.6,
+                                            1.05,
+                                            5.2
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_electric_spark.json",
+                           "name":  "Vfx_A1_Spark_SW",
+                           "intervalSec":  1.95,
+                           "direction":  [
+                                             0.5,
+                                             0.6,
+                                             0.4
+                                         ],
+                           "activeRange":  38,
+                           "position":  [
+                                            -9.9,
+                                            2.35,
+                                            -8.1
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_electric_spark.json",
+                           "name":  "Vfx_A1_Spark_NE",
+                           "intervalSec":  2.4,
+                           "direction":  [
+                                             -0.5,
+                                             0.5,
+                                             -0.3
+                                         ],
+                           "activeRange":  40,
+                           "position":  [
+                                            10.1,
+                                            2.4,
+                                            8.5
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_fire_glow.json",
+                           "name":  "Vfx_A2_Fire",
+                           "intervalSec":  0.3,
+                           "direction":  [
+                                             0,
+                                             1,
+                                             0
+                                         ],
+                           "activeRange":  42,
+                           "position":  [
+                                            -6,
+                                            4.05,
+                                            36.8
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_smoke_plume.json",
+                           "name":  "Vfx_A2_Smoke",
+                           "intervalSec":  0.65,
+                           "direction":  [
+                                             0.2,
+                                             1,
+                                             0.1
+                                         ],
+                           "activeRange":  50,
+                           "position":  [
+                                            -6,
+                                            4.45,
+                                            36.8
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_embers.json",
+                           "name":  "Vfx_A2_Embers",
+                           "intervalSec":  0.52,
+                           "direction":  [
+                                             0.15,
+                                             1,
+                                             0.1
+                                         ],
+                           "activeRange":  42,
+                           "position":  [
+                                            5.6,
+                                            4.1,
+                                            26.8
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_electric_spark.json",
+                           "name":  "Vfx_A2_Spark_SE",
+                           "intervalSec":  1.85,
+                           "direction":  [
+                                             -0.4,
+                                             0.6,
+                                             0.4
+                                         ],
+                           "activeRange":  42,
+                           "position":  [
+                                            9.9,
+                                            5.55,
+                                            23.7
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_electric_spark.json",
+                           "name":  "Vfx_A2_Spark_NW",
+                           "intervalSec":  2.3,
+                           "direction":  [
+                                             0.4,
+                                             0.5,
+                                             -0.4
+                                         ],
+                           "activeRange":  42,
+                           "position":  [
+                                            -10.1,
+                                            5.6,
+                                            41.1
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_fire_glow.json",
+                           "name":  "Vfx_A3_Fire",
+                           "intervalSec":  0.3,
+                           "direction":  [
+                                             0,
+                                             1,
+                                             0
+                                         ],
+                           "activeRange":  42,
+                           "position":  [
+                                            33.6,
+                                            7.35,
+                                            66
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_smoke_plume.json",
+                           "name":  "Vfx_A3_Smoke",
+                           "intervalSec":  0.62,
+                           "direction":  [
+                                             0.2,
+                                             1,
+                                             0.1
+                                         ],
+                           "activeRange":  52,
+                           "position":  [
+                                            33.6,
+                                            7.75,
+                                            66
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_embers.json",
+                           "name":  "Vfx_A3_Embers",
+                           "intervalSec":  0.5,
+                           "direction":  [
+                                             -0.2,
+                                             1,
+                                             0.1
+                                         ],
+                           "activeRange":  42,
+                           "position":  [
+                                            45.4,
+                                            7.6,
+                                            65.6
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_electric_spark.json",
+                           "name":  "Vfx_A3_Spark_SW",
+                           "intervalSec":  1.9,
+                           "direction":  [
+                                             0.4,
+                                             0.6,
+                                             0.4
+                                         ],
+                           "activeRange":  42,
+                           "position":  [
+                                            30.1,
+                                            8.85,
+                                            51.3
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_electric_spark.json",
+                           "name":  "Vfx_A3_Spark_NE",
+                           "intervalSec":  2.25,
+                           "direction":  [
+                                             -0.4,
+                                             0.5,
+                                             -0.4
+                                         ],
+                           "activeRange":  42,
+                           "position":  [
+                                            49.1,
+                                            8.9,
+                                            69.7
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_fire_glow.json",
+                           "name":  "Vfx_A4_Fire_NE",
+                           "intervalSec":  0.28,
+                           "direction":  [
+                                             0,
+                                             1,
+                                             0
+                                         ],
+                           "activeRange":  48,
+                           "position":  [
+                                            15.2,
+                                            9.05,
+                                            93.2
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_smoke_plume.json",
+                           "name":  "Vfx_A4_Smoke_NE",
+                           "intervalSec":  0.58,
+                           "direction":  [
+                                             0.25,
+                                             1,
+                                             0.1
+                                         ],
+                           "activeRange":  55,
+                           "position":  [
+                                            15.2,
+                                            9.45,
+                                            93.2
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_fire_glow.json",
+                           "name":  "Vfx_A4_Fire_NW",
+                           "intervalSec":  0.34,
+                           "direction":  [
+                                             0,
+                                             1,
+                                             0
+                                         ],
+                           "activeRange":  48,
+                           "position":  [
+                                            2.4,
+                                            9,
+                                            93.4
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_embers.json",
+                           "name":  "Vfx_A4_Embers_SW",
+                           "intervalSec":  0.45,
+                           "direction":  [
+                                             0.2,
+                                             1,
+                                             0.2
+                                         ],
+                           "activeRange":  48,
+                           "position":  [
+                                            2.2,
+                                            9.2,
+                                            82.6
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_embers.json",
+                           "name":  "Vfx_A4_Embers_SE",
+                           "intervalSec":  0.48,
+                           "direction":  [
+                                             -0.2,
+                                             1,
+                                             0.2
+                                         ],
+                           "activeRange":  48,
+                           "position":  [
+                                            15.4,
+                                            9.2,
+                                            82.6
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_electric_spark.json",
+                           "name":  "Vfx_A4_Spark_SW",
+                           "intervalSec":  1.6,
+                           "direction":  [
+                                             0.4,
+                                             0.6,
+                                             0.4
+                                         ],
+                           "activeRange":  48,
+                           "position":  [
+                                            1.3,
+                                            10.55,
+                                            79.9
+                                        ]
+                       },
+                       {
+                           "vfxPath":  "Assets/VFX/vfx_env_electric_spark.json",
+                           "name":  "Vfx_A4_Spark_NE",
+                           "intervalSec":  1.75,
+                           "direction":  [
+                                             -0.4,
+                                             0.5,
+                                             -0.4
+                                         ],
+                           "activeRange":  48,
+                           "position":  [
+                                            17.9,
+                                            10.6,
+                                            96.5
+                                        ]
+                       }
+                   ],
+    "ambientArcs":  [
+                        {
+                            "lifetimeSec":  0.17,
+                            "activeRange":  44,
+                            "intervalSec":  2.8,
+                            "color":  [
+                                          0.32,
+                                          0.88,
+                                          1
+                                      ],
+                            "name":  "Arc_A1_SW",
+                            "halfWidth":  0.14,
+                            "endPos":  [
+                                           -6.4,
+                                           3.05,
+                                           -2.7
+                                       ],
+                            "startPos":  [
+                                             -9.8,
+                                             2.65,
+                                             -8
+                                         ]
+                        },
+                        {
+                            "lifetimeSec":  0.15,
+                            "activeRange":  44,
+                            "intervalSec":  3.4,
+                            "color":  [
+                                          0.28,
+                                          0.82,
+                                          1
+                                      ],
+                            "name":  "Arc_A1_NE",
+                            "halfWidth":  0.13,
+                            "endPos":  [
+                                           6.4,
+                                           3,
+                                           -2.3
+                                       ],
+                            "startPos":  [
+                                             10,
+                                             2.75,
+                                             8.4
+                                         ]
+                        },
+                        {
+                            "lifetimeSec":  0.18,
+                            "activeRange":  46,
+                            "intervalSec":  2.5,
+                            "color":  [
+                                          0.35,
+                                          0.9,
+                                          1
+                                      ],
+                            "name":  "Arc_A2_SE",
+                            "halfWidth":  0.15,
+                            "endPos":  [
+                                           5.8,
+                                           6.2,
+                                           26.8
+                                       ],
+                            "startPos":  [
+                                             9.9,
+                                             5.85,
+                                             23.8
+                                         ]
+                        },
+                        {
+                            "lifetimeSec":  0.18,
+                            "activeRange":  46,
+                            "intervalSec":  2.6,
+                            "color":  [
+                                          0.32,
+                                          0.88,
+                                          1
+                                      ],
+                            "name":  "Arc_A3_SW",
+                            "halfWidth":  0.15,
+                            "endPos":  [
+                                           33.2,
+                                           9.55,
+                                           55.2
+                                       ],
+                            "startPos":  [
+                                             30.1,
+                                             9.1,
+                                             51.4
+                                         ]
+                        },
+                        {
+                            "lifetimeSec":  0.2,
+                            "activeRange":  52,
+                            "intervalSec":  2.1,
+                            "color":  [
+                                          0.45,
+                                          0.85,
+                                          1
+                                      ],
+                            "name":  "Arc_A4_SW",
+                            "halfWidth":  0.18,
+                            "endPos":  [
+                                           2.2,
+                                           11.2,
+                                           82.6
+                                       ],
+                            "startPos":  [
+                                             1.3,
+                                             10.8,
+                                             80
+                                         ]
+                        },
+                        {
+                            "lifetimeSec":  0.19,
+                            "activeRange":  52,
+                            "intervalSec":  3,
+                            "color":  [
+                                          0.75,
+                                          0.45,
+                                          1
+                                      ],
+                            "name":  "Arc_A4_NE",
+                            "halfWidth":  0.16,
+                            "endPos":  [
+                                           15.4,
+                                           11.2,
+                                           82.6
+                                       ],
+                            "startPos":  [
+                                             17.9,
+                                             10.8,
+                                             96.4
+                                         ]
+                        }
+                    ]
+}

@@ -1,0 +1,4 @@
+#include "resource.h"
+
+// Application executable and window icon (lowest ID is used by Windows Explorer for the .exe icon).
+IDI_APP_ICON ICON "GameIcon.ico"

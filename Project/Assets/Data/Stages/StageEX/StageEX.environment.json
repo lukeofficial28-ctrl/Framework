@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "clearColor": [0.03, 0.035, 0.075, 1.0],
+  "ambientSky": [0.28, 0.36, 0.56],
+  "ambientGround": [0.09, 0.10, 0.16],
+  "lights": [
+    {
+      "name": "Directional Light",
+      "type": "Directional",
+      "position": [0.0, 40.0, 60.0],
+      "rotation": [0.83777, -0.4887, 0.0],
+      "color": [0.76, 0.86, 1.0],
+      "intensity": 1.08,
+      "radius": 20.0
+    },
+    {
+      "name": "PointLight_ArenaCenter",
+      "type": "Point",
+      "position": [0.0, 5.5, 0.0],
+      "rotation": [0.0, 0.0, 0.0],
+      "color": [1.0, 0.78, 0.50],
+      "intensity": 1.25,
+      "radius": 32.0
+    },
+    {
+      "name": "PointLight_AstralCore",
+      "type": "Point",
+      "position": [0.0, 6.0, 10.0],
+      "rotation": [0.0, 0.0, 0.0],
+      "color": [0.22, 0.68, 1.0],
+      "intensity": 1.65,
+      "radius": 26.0
+    }
+  ],
+  "props": [
+    {
+      "name": "EX_Ground",
+      "modelPath": "Assets/Art/Environments/Stage1/Ground/Ground.gltf",
+      "position": [0.0, 0.0, 0.0],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [0.8, 1.0, 0.8],
+      "castShadow": false,
+      "meshCollider": true,
+      "roughness": 0.78,
+      "metallic": 0.08,
+      "weathering": 0.90
+    },
+    {
+      "name": "House_1",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_01/SM_Destroyed_Skyscraper_01.gltf",
+      "position": [-40.9804, -5.92195, 0.0],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    },
+    {
+      "name": "House_2",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_02/SM_Destroyed_Skyscraper_03.gltf",
+      "position": [-41.82018, -8.409, -28.03868],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    },
+    {
+      "name": "House_3",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_03/SM_Destroyed_Skyscraper_10.gltf",
+      "position": [-16.51821, -5.60091, -41.2523],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    },
+    {
+      "name": "House_4",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_03/SM_Destroyed_Skyscraper_10.gltf",
+      "position": [10.83147, -5.1657, -41.41992],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    },
+    {
+      "name": "House_5",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_04/SM_Destroyed_Skyscraper_15.gltf",
+      "position": [36.55919, -4.1707, -41.30528],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    },
+    {
+      "name": "House_6",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_05/SM_Destroyed_Skyscraper_13.gltf",
+      "position": [38.96257, -8.91819, -16.57768],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    },
+    {
+      "name": "House_7",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_01/SM_Destroyed_Skyscraper_01.gltf",
+      "position": [41.1301, -4.81657, 7.11432],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    },
+    {
+      "name": "House_8",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_02/SM_Destroyed_Skyscraper_03.gltf",
+      "position": [40.93152, -4.27615, 35.4152],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    },
+    {
+      "name": "House_9",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_02/SM_Destroyed_Skyscraper_03.gltf",
+      "position": [12.81777, -6.16383, 41.06989],
+      "rotation": [0.0, 1.570796, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    },
+    {
+      "name": "House_10",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_03/SM_Destroyed_Skyscraper_10.gltf",
+      "position": [-18.62599, -7.19021, 42.1225],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    },
+    {
+      "name": "House_11",
+      "modelPath": "Assets/Art/Environments/Stage1/BrokenTown/Building_02/SM_Destroyed_Skyscraper_03.gltf",
+      "position": [-40.78864, -2.71838, 27.91037],
+      "rotation": [0.0, 3.141593, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "castShadow": false,
+      "meshCollider": false
+    }
+  ],
+  "boxColliders": [
+    {
+      "name": "Blue_Boss_North_Wall",
+      "position": [0.0, 5.0, 30.0],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "halfExtents": [31.0, 5.0, 0.5],
+      "visibleEnergyWall": true,
+      "color": [0.22, 0.68, 1.0]
+    },
+    {
+      "name": "Blue_Boss_South_Wall",
+      "position": [0.0, 5.0, -30.0],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "halfExtents": [31.0, 5.0, 0.5],
+      "visibleEnergyWall": true,
+      "color": [0.22, 0.68, 1.0]
+    },
+    {
+      "name": "Blue_Boss_East_Wall",
+      "position": [30.0, 5.0, 0.0],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "halfExtents": [0.5, 5.0, 31.0],
+      "visibleEnergyWall": true,
+      "color": [0.22, 0.68, 1.0]
+    },
+    {
+      "name": "Blue_Boss_West_Wall",
+      "position": [-30.0, 5.0, 0.0],
+      "rotation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "halfExtents": [0.5, 5.0, 31.0],
+      "visibleEnergyWall": true,
+      "color": [0.22, 0.68, 1.0]
+    }
+  ],
+  "barriers": [],
+  "ambientVfx": [
+    { "name": "EX_Ember_N",  "vfxPath": "Assets/VFX/vfx_env_embers.json", "position": [0.0, 0.5, 22.0],   "direction": [0.0, 1.0, 0.0], "intervalSec": 0.55, "activeRange": 48.0 },
+    { "name": "EX_Ember_S",  "vfxPath": "Assets/VFX/vfx_env_embers.json", "position": [0.0, 0.5, -22.0],  "direction": [0.0, 1.0, 0.0], "intervalSec": 0.55, "activeRange": 48.0 },
+    { "name": "EX_Ember_E",  "vfxPath": "Assets/VFX/vfx_env_embers.json", "position": [22.0, 0.5, 0.0],   "direction": [0.0, 1.0, 0.0], "intervalSec": 0.55, "activeRange": 48.0 },
+    { "name": "EX_Ember_W",  "vfxPath": "Assets/VFX/vfx_env_embers.json", "position": [-22.0, 0.5, 0.0],  "direction": [0.0, 1.0, 0.0], "intervalSec": 0.55, "activeRange": 48.0 },
+    { "name": "EX_Ash_NE",   "vfxPath": "Assets/VFX/vfx_env_ash_fall.json", "position": [15.0, 9.0, 15.0],  "direction": [0.0, -1.0, 0.0], "intervalSec": 0.45, "activeRange": 55.0 },
+    { "name": "EX_Ash_NW",   "vfxPath": "Assets/VFX/vfx_env_ash_fall.json", "position": [-15.0, 9.0, 15.0], "direction": [0.0, -1.0, 0.0], "intervalSec": 0.45, "activeRange": 55.0 }
+  ],
+  "ambientArcs": [
+    { "name": "EX_Arc_NE", "start": [26.0, 4.5, 26.0],  "end": [26.0, 0.4, 22.0],  "color": [0.22, 0.85, 1.0], "halfWidth": 0.24, "lifetimeSec": 0.28, "intervalSec": 1.6, "activeRange": 58.0 },
+    { "name": "EX_Arc_NW", "start": [-26.0, 4.5, 26.0], "end": [-26.0, 0.4, 22.0], "color": [0.22, 0.85, 1.0], "halfWidth": 0.24, "lifetimeSec": 0.28, "intervalSec": 1.8, "activeRange": 58.0 },
+    { "name": "EX_Arc_SE", "start": [26.0, 4.5, -26.0], "end": [22.0, 0.4, -26.0], "color": [0.35, 0.65, 1.0], "halfWidth": 0.24, "lifetimeSec": 0.28, "intervalSec": 2.1, "activeRange": 58.0 },
+    { "name": "EX_Arc_SW", "start": [-26.0, 4.5, -26.0],"end": [-22.0, 0.4, -26.0],"color": [0.35, 0.65, 1.0], "halfWidth": 0.24, "lifetimeSec": 0.28, "intervalSec": 1.9, "activeRange": 58.0 }
+  ]
+}

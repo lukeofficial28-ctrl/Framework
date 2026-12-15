@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "missions": [
+    {
+      "id": "Tutorial_01",
+      "areaIndex": 1,
+      "title": "TUTORIAL : [ COMBAT PROTOCOL ]",
+      "description": "全7ステップの戦闘プロトコルを完了して訓練個体を撃破せよ",
+      "autoStart": true,
+      "triggerCenter": [ 0.0, 1.0, 0.0 ],
+      "triggerHalfExtents": [ 12.0, 4.5, 12.0 ],
+      "lockBarriers": [ "Barrier_1A" ],
+      "unlockBarriersOnClear": [ "Barrier_1A" ],
+      "waves": [
+        {
+          "characterId": "Tutorial_Monster",
+          "name": "Area1_Tutorial_Monster",
+          "position": [ 0.0, 0.0, 0.0 ],
+          "yawDeg": 180.0
+        }
+      ]
+    }
+  ]
+}

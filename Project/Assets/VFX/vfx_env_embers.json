@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "name": "vfx_env_embers",
+  "spawnRatePerSec": 0.0,
+  "layers": [
+    {
+      "layerName": "Rising_Embers",
+      "shape": "SoftOrb",
+      "angleMode": "Random",
+      "spawnCount": 4,
+      "delay": 0.0,
+      "delayJitter": 0.18,
+      "lifetimeMin": 1.6,
+      "lifetimeMax": 3.2,
+      "speedMin": 0.35,
+      "speedMax": 1.05,
+      "directionBias": 0.25,
+      "upwardBias": 0.85,
+      "spawnRadius": 0.85,
+      "gravity": 0.55,
+      "drag": 0.45,
+      "startSize": 0.055,
+      "endSize": 0.014,
+      "aspectRatio": 1.0,
+      "shapeParam": 0.25,
+      "startColor": [ 1.0, 0.62, 0.18, 0.95 ],
+      "endColor": [ 1.0, 0.16, 0.04, 0.0 ],
+      "emissiveMultiplier": 3.4,
+      "additiveBlend": true,
+      "dissolveStrength": 0.35,
+      "alignToVelocity": false,
+      "easeOutScale": false
+    }
+  ]
+}

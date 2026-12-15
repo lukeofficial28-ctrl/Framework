@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "language": "ja",
+  "hudScale": 1.0000,
+  "showControlHints": false,
+  "masterVolume": 0.0000,
+  "bgmVolume": 0.0997,
+  "seVolume": 0.1825,
+  "bloomEnabled": true,
+  "bloomIntensity": 0.4500,
+  "fxaaEnabled": true,
+  "fullscreen": true,
+  "cameraSensX": 0.0024,
+  "cameraSensY": 0.0020,
+  "baseFOV": 60.0000,
+  "invertX": false,
+  "invertY": false,
+  "enableDynamicFOV": true
+}

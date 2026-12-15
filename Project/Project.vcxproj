@@ -1,0 +1,601 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|x64">
+      <Configuration>Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{A4E6F218-7C39-4B52-9D1A-8E5F12B3C401}</ProjectGuid>
+    <RootNamespace>FW</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)$(Platform)\$(Configuration)\Obj\</IntDir>
+    <TargetName>Game</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <TreatAngleIncludeAsExternal>true</TreatAngleIncludeAsExternal>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;UNICODE;_UNICODE;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;RAPIDJSON_HAS_STDSTRING=1;ENGINE_DEBUG=1;ENABLE_EDITOR=1;ENABLE_PROFILER=1;ENABLE_D3D12_DEBUG_LAYER=1;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 /Zc:__cplusplus /Zc:preprocessor /FS %(AdditionalOptions)</AdditionalOptions>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <ForcedIncludeFiles>Pch.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <AdditionalIncludeDirectories>$(ProjectDir)Src;$(ProjectDir)ThirdParty;$(ProjectDir)ThirdParty\cgltf;$(ProjectDir)ThirdParty\d3dx12;$(ProjectDir)ThirdParty\D3D12MemoryAllocator;$(ProjectDir)ThirdParty\rapidjson\include;$(ProjectDir)ThirdParty\imgui;$(ProjectDir)ThirdParty\imgui\backends;$(ProjectDir)ThirdParty\imguizmo;$(ProjectDir)ThirdParty\RecastNavigation\Recast\Include;$(ProjectDir)ThirdParty\RecastNavigation\Detour\Include;$(ProjectDir)..\packages\directxtex_desktop_2019.2024.10.29.1\include;$(ProjectDir)..\packages\Microsoft.XAudio2.Redist.1.2.11\build\native\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d12.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;dxcompiler.lib;xinput.lib;dbghelp.lib;psapi.lib;winmm.lib;DirectXTex.lib;xaudio2_9redist.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\packages\directxtex_desktop_2019.2024.10.29.1\native\lib\x64\Debug;$(ProjectDir)..\packages\Microsoft.XAudio2.Redist.1.2.11\build\native\debug\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /Y /D "$(ProjectDir)..\packages\Microsoft.XAudio2.Redist.1.2.11\build\native\debug\bin\x64\xaudio2_9redist.dll" "$(OutDir)"&#x0D;&#x0A;xcopy /Y /D "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxcompiler.dll" "$(OutDir)"&#x0D;&#x0A;xcopy /Y /D "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(OutDir)"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <TreatAngleIncludeAsExternal>true</TreatAngleIncludeAsExternal>
+      <SDLCheck>true</SDLCheck>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <Optimization>MaxSpeed</Optimization>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;UNICODE;_UNICODE;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;RAPIDJSON_HAS_STDSTRING=1;ENGINE_RELEASE=1;ENABLE_EDITOR=1;ENABLE_PROFILER=1;ENABLE_D3D12_DEBUG_LAYER=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 /Zc:__cplusplus /Zc:preprocessor /FS %(AdditionalOptions)</AdditionalOptions>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <ForcedIncludeFiles>Pch.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <AdditionalIncludeDirectories>$(ProjectDir)Src;$(ProjectDir)ThirdParty;$(ProjectDir)ThirdParty\cgltf;$(ProjectDir)ThirdParty\d3dx12;$(ProjectDir)ThirdParty\D3D12MemoryAllocator;$(ProjectDir)ThirdParty\rapidjson\include;$(ProjectDir)ThirdParty\imgui;$(ProjectDir)ThirdParty\imgui\backends;$(ProjectDir)ThirdParty\imguizmo;$(ProjectDir)ThirdParty\RecastNavigation\Recast\Include;$(ProjectDir)ThirdParty\RecastNavigation\Detour\Include;$(ProjectDir)..\packages\directxtex_desktop_2019.2024.10.29.1\include;$(ProjectDir)..\packages\Microsoft.XAudio2.Redist.1.2.11\build\native\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d12.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;dxcompiler.lib;xinput.lib;dbghelp.lib;psapi.lib;winmm.lib;DirectXTex.lib;xaudio2_9redist.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\packages\directxtex_desktop_2019.2024.10.29.1\native\lib\x64\Release;$(ProjectDir)..\packages\Microsoft.XAudio2.Redist.1.2.11\build\native\release\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /Y /D "$(ProjectDir)..\packages\Microsoft.XAudio2.Redist.1.2.11\build\native\release\bin\x64\xaudio2_9redist.dll" "$(OutDir)"&#x0D;&#x0A;xcopy /Y /D "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxcompiler.dll" "$(OutDir)"&#x0D;&#x0A;xcopy /Y /D "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(OutDir)"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <TreatAngleIncludeAsExternal>true</TreatAngleIncludeAsExternal>
+      <SDLCheck>true</SDLCheck>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <Optimization>MaxSpeed</Optimization>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;UNICODE;_UNICODE;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;RAPIDJSON_HAS_STDSTRING=1;ENGINE_SHIPPING=1;ENABLE_EDITOR=0;ENABLE_PROFILER=0;ENABLE_D3D12_DEBUG_LAYER=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 /Zc:__cplusplus /Zc:preprocessor /FS %(AdditionalOptions)</AdditionalOptions>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <ForcedIncludeFiles>Pch.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <AdditionalIncludeDirectories>$(ProjectDir)Src;$(ProjectDir)ThirdParty;$(ProjectDir)ThirdParty\cgltf;$(ProjectDir)ThirdParty\d3dx12;$(ProjectDir)ThirdParty\D3D12MemoryAllocator;$(ProjectDir)ThirdParty\rapidjson\include;$(ProjectDir)ThirdParty\imgui;$(ProjectDir)ThirdParty\imgui\backends;$(ProjectDir)ThirdParty\imguizmo;$(ProjectDir)ThirdParty\RecastNavigation\Recast\Include;$(ProjectDir)ThirdParty\RecastNavigation\Detour\Include;$(ProjectDir)..\packages\directxtex_desktop_2019.2024.10.29.1\include;$(ProjectDir)..\packages\Microsoft.XAudio2.Redist.1.2.11\build\native\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <AdditionalDependencies>d3d12.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;dxcompiler.lib;xinput.lib;dbghelp.lib;psapi.lib;winmm.lib;DirectXTex.lib;xaudio2_9redist.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\packages\directxtex_desktop_2019.2024.10.29.1\native\lib\x64\Release;$(ProjectDir)..\packages\Microsoft.XAudio2.Redist.1.2.11\build\native\release\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /Y /D "$(ProjectDir)..\packages\Microsoft.XAudio2.Redist.1.2.11\build\native\release\bin\x64\xaudio2_9redist.dll" "$(OutDir)"&#x0D;&#x0A;xcopy /Y /D "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxcompiler.dll" "$(OutDir)"&#x0D;&#x0A;xcopy /Y /D "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(OutDir)"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Src\Application\GameApplication.cpp" />
+    <ClCompile Include="Src\Application\GameAppSession.cpp" />
+    <ClCompile Include="Src\Application\GameAppSimulation.cpp" />
+    <ClCompile Include="Src\Application\main.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Camera\GameCamera.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\CharacterBase.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\CombatHitGeometry.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\CombatSystem.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\Enemies\EnemyAISystem.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\Enemies\EnemyBase.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\Enemies\EnemyCombatBehavior.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\Enemies\EnemyStateTreeTasks.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\Enemies\FormationBossController.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\Enemies\FormationBossVisuals.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\Enemies\TrainingDecoySystem.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\Player\PlayerBase.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\Player\PlayerCombatActions.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\Player\PlayerUltController.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Character\WeaponBase.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Stage\BattleRecordSystem.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Stage\CinematicChoreography.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Stage\GameFlowSystem.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Stage\StageAtmosphere.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Stage\StageDirector.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Stage\StageLoader.cpp" />
+    <ClCompile Include="Src\Application\Scripts\Stage\UserConfig.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\GameHUD.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDBossAndObjective.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDCombatRenderer.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDComboAndHints.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDFlowOverlays.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDLocalization.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDMenuWidgets.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDPauseOverlay.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDPlayerStatus.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDPrimitives.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDResultOverlay.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDSettingsOverlay.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDTitleOverlay.cpp" />
+    <ClCompile Include="Src\Application\Scripts\UI\HUDWorldMarkers.cpp" />
+    <ClCompile Include="Src\Editor\EditorApplication.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\ActionStudioPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\ActionTimelinePanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\AssetBrowserPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\DataDiagnosticsPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\HierarchyPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\InspectorPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\NavigationPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\PlayerControlsPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\ProfilerPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\StateTreeEditorPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\TestLabPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Editor\Panels\VFXEditorPanel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="Src\Engine\AI\NavigationSystem.cpp" />
+    <ClCompile Include="Src\Engine\AI\StateTree\StateTreeAsset.cpp" />
+    <ClCompile Include="Src\Engine\AI\StateTree\StateTreeConditions.cpp" />
+    <ClCompile Include="Src\Engine\AI\StateTree\StateTreeRunner.cpp" />
+    <ClCompile Include="Src\Engine\AI\StateTree\StateTreeTasks.cpp" />
+    <ClCompile Include="Src\Engine\Animation\AnimationNotifySystem.cpp" />
+    <ClCompile Include="Src\Engine\Animation\AnimationStateMachine.cpp" />
+    <ClCompile Include="Src\Engine\Animation\Animator.cpp" />
+    <ClCompile Include="Src\Engine\Animation\DefaultAnimations.cpp" />
+    <ClCompile Include="Src\Engine\Animation\Skeleton.cpp" />
+    <ClCompile Include="Src\Engine\Audio\AudioEngine.cpp" />
+    <ClCompile Include="Src\Engine\Audio\XAudio2Manager.cpp" />
+    <ClCompile Include="Src\Engine\Data\ActionLibrary.cpp" />
+    <ClCompile Include="Src\Engine\Data\GameConfigManager.cpp" />
+    <ClCompile Include="Src\Engine\Data\MasterDataManager.cpp" />
+    <ClCompile Include="Src\Engine\Data\PlayerControlsConfig.cpp" />
+    <ClCompile Include="Src\Engine\Data\TimelineSerializer.cpp" />
+    <ClCompile Include="Src\Engine\Physics\CollisionSystem.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\DebugPass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Mesh.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\MeshLibrary.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\MeshPreloader.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\ModelLoader.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\ParticlePass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\ArcBoltPass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\AuraShellPass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\GhostTrailPass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\GroundFissurePass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\HexBarrierPass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\HoloRingPass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\OutlinePass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\ParticleFormationPass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\ResultOverlayPass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\SkyDomePass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\SpatialRiftPass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\TitleCorePass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\VoxelVortexPass.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\PostProcessPipeline.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\PrimitiveMesh.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\RenderPipeline.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\RenderPipelineSetup.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\SceneCamera.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\ShadowMap.cpp" />
+    <ClCompile Include="Src\Engine\Rendering\Passes\TrailPass.cpp" />
+    <ClCompile Include="Src\Engine\Scene\SceneSerializer.cpp" />
+    <ClCompile Include="Src\Engine\Scene\World.cpp" />
+    <ClCompile Include="Src\Engine\UI\UiBackend.cpp" />
+    <ClCompile Include="Src\Pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Src\System\Core\CrashHandler.cpp" />
+    <ClCompile Include="Src\System\Core\JobSystem.cpp" />
+    <ClCompile Include="Src\System\Core\Logger.cpp" />
+    <ClCompile Include="Src\System\Core\Profiler.cpp" />
+    <ClCompile Include="Src\System\Core\Timer.cpp" />
+    <ClCompile Include="Src\System\Platform\FileSystem.cpp" />
+    <ClCompile Include="Src\System\Platform\InputDevice.cpp" />
+    <ClCompile Include="Src\System\Platform\PlatformWindow.cpp" />
+    <ClCompile Include="Src\System\RHI\DescriptorHeap.cpp" />
+    <ClCompile Include="Src\System\RHI\GpuBuffer.cpp" />
+    <ClCompile Include="Src\System\RHI\GraphicsDevice.cpp" />
+    <ClCompile Include="Src\System\RHI\ShaderCompiler.cpp" />
+    <ClCompile Include="Src\System\RHI\TextureLoader.cpp" />
+    <ClCompile Include="Src\System\Serialization\JsonCodec.cpp" />
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\Recast.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\RecastAlloc.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\RecastArea.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\RecastAssert.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\RecastContour.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\RecastFilter.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\RecastLayers.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\RecastMesh.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\RecastMeshDetail.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\RecastRasterization.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Recast\Source\RecastRegion.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Detour\Source\DetourAlloc.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Detour\Source\DetourAssert.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Detour\Source\DetourCommon.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Detour\Source\DetourNavMesh.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Detour\Source\DetourNavMeshBuilder.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Detour\Source\DetourNavMeshQuery.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\RecastNavigation\Detour\Source\DetourNode.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_demo.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_draw.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_tables.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_widgets.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\backends\imgui_impl_win32.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\backends\imgui_impl_dx12.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imguizmo\GraphEditor.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imguizmo\ImCurveEdit.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imguizmo\ImGradient.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imguizmo\ImGuizmo.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imguizmo\ImSequencer.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imguizmo\ImVectorEditor.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <ForcedIncludeFiles></ForcedIncludeFiles>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Src\Application\GameApplication.h" />
+    <ClInclude Include="Src\Application\Scripts\Camera\GameCamera.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\CharacterBase.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\CombatHitGeometry.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\CombatSystem.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\Enemies\EnemyAISystem.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\Enemies\EnemyBase.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\Enemies\EnemyRuntimeState.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\Enemies\EnemyStateTreeTasks.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\Enemies\FormationBossController.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\Enemies\TrainingDecoySystem.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\Player\PlayerBase.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\Player\PlayerFrameContext.h" />
+    <ClInclude Include="Src\Application\Scripts\Character\WeaponBase.h" />
+    <ClInclude Include="Src\Application\Scripts\Stage\BattleRecordSystem.h" />
+    <ClInclude Include="Src\Application\Scripts\Stage\CinematicChoreography.h" />
+    <ClInclude Include="Src\Application\Scripts\Stage\GameFlowSystem.h" />
+    <ClInclude Include="Src\Application\Scripts\Stage\StageDirector.h" />
+    <ClInclude Include="Src\Application\Scripts\Stage\UserConfig.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\GameHUD.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDCombatModules.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDCombatRenderer.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDFlowOverlays.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDLocalization.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDMenuWidgets.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDPauseOverlay.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDPrimitives.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDResultOverlay.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDSettingsOverlay.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDTheme.h" />
+    <ClInclude Include="Src\Application\Scripts\UI\HUDTitleOverlay.h" />
+    <ClInclude Include="Src\Editor\EditorApplication.h" />
+    <ClInclude Include="Src\Editor\EditorWindowIds.h" />
+    <ClInclude Include="Src\Editor\Panels\ActionStudioPanel.h" />
+    <ClInclude Include="Src\Editor\Panels\ActionTimelinePanel.h" />
+    <ClInclude Include="Src\Editor\Panels\AssetBrowserPanel.h" />
+    <ClInclude Include="Src\Editor\Panels\DataDiagnosticsPanel.h" />
+    <ClInclude Include="Src\Editor\Panels\HierarchyPanel.h" />
+    <ClInclude Include="Src\Editor\Panels\InspectorPanel.h" />
+    <ClInclude Include="Src\Editor\Panels\NavigationPanel.h" />
+    <ClInclude Include="Src\Editor\Panels\PlayerControlsPanel.h" />
+    <ClInclude Include="Src\Editor\Panels\ProfilerPanel.h" />
+    <ClInclude Include="Src\Editor\Panels\StateTreeEditorPanel.h" />
+    <ClInclude Include="Src\Editor\Panels\TestLabPanel.h" />
+    <ClInclude Include="Src\Editor\Panels\VFXEditorPanel.h" />
+    <ClInclude Include="Src\Engine\AI\NavigationSystem.h" />
+    <ClInclude Include="Src\Engine\AI\StateTree\StateTreeAsset.h" />
+    <ClInclude Include="Src\Engine\AI\StateTree\StateTreeConditions.h" />
+    <ClInclude Include="Src\Engine\AI\StateTree\StateTreeContext.h" />
+    <ClInclude Include="Src\Engine\AI\StateTree\StateTreeRunner.h" />
+    <ClInclude Include="Src\Engine\AI\StateTree\StateTreeTasks.h" />
+    <ClInclude Include="Src\Engine\AI\StateTree\StateTreeTypes.h" />
+    <ClInclude Include="Src\Engine\Animation\ActionDefinition.h" />
+    <ClInclude Include="Src\Engine\Animation\AnimationNotifySystem.h" />
+    <ClInclude Include="Src\Engine\Animation\AnimationStateMachine.h" />
+    <ClInclude Include="Src\Engine\Animation\Animator.h" />
+    <ClInclude Include="Src\Engine\Animation\DefaultAnimations.h" />
+    <ClInclude Include="Src\Engine\Animation\Skeleton.h" />
+    <ClInclude Include="Src\Engine\Audio\AudioEngine.h" />
+    <ClInclude Include="Src\Engine\Audio\XAudio2Manager.h" />
+    <ClInclude Include="Src\Engine\Data\ActionLibrary.h" />
+    <ClInclude Include="Src\Engine\Data\Config\CombatConfigData.h" />
+    <ClInclude Include="Src\Engine\Data\Config\GameplayConfigData.h" />
+    <ClInclude Include="Src\Engine\Data\GameConfigManager.h" />
+    <ClInclude Include="Src\Engine\Data\MasterDataManager.h" />
+    <ClInclude Include="Src\Engine\Data\PlayerControlsConfig.h" />
+    <ClInclude Include="Src\Engine\Data\TimelineSerializer.h" />
+    <ClInclude Include="Src\Engine\Physics\CollisionSystem.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\DebugPass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Mesh.h" />
+    <ClInclude Include="Src\Engine\Rendering\MeshLibrary.h" />
+    <ClInclude Include="Src\Engine\Rendering\MeshPreloader.h" />
+    <ClInclude Include="Src\Engine\Rendering\ModelLoader.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\ParticlePass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\ArcBoltPass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\AuraShellPass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\GhostTrailPass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\GroundFissurePass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\HexBarrierPass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\HoloRingPass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\OutlinePass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\ParticleFormationPass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\ResultOverlayPass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\SkyDomePass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\SpatialRiftPass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\TitleCorePass.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\VoxelVortexPass.h" />
+    <ClInclude Include="Src\Engine\Rendering\PostProcessPipeline.h" />
+    <ClInclude Include="Src\Engine\Rendering\PrimitiveMesh.h" />
+    <ClInclude Include="Src\Engine\Rendering\RenderPipeline.h" />
+    <ClInclude Include="Src\Engine\Rendering\SceneCamera.h" />
+    <ClInclude Include="Src\Engine\Rendering\ShadowMap.h" />
+    <ClInclude Include="Src\Engine\Rendering\VFXPassSet.h" />
+    <ClInclude Include="Src\Engine\Rendering\Passes\TrailPass.h" />
+    <ClInclude Include="Src\Engine\Scene\Components\CameraComponent.h" />
+    <ClInclude Include="Src\Engine\Scene\Components\ColliderComponent.h" />
+    <ClInclude Include="Src\Engine\Scene\Components\CombatComponent.h" />
+    <ClInclude Include="Src\Engine\Scene\Components\EnemyAIComponent.h" />
+    <ClInclude Include="Src\Engine\Scene\Components\LightComponent.h" />
+    <ClInclude Include="Src\Engine\Scene\Components\MeshComponent.h" />
+    <ClInclude Include="Src\Engine\Scene\Components\TransformComponent.h" />
+    <ClInclude Include="Src\Engine\Scene\SceneSerializer.h" />
+    <ClInclude Include="Src\Engine\Scene\World.h" />
+    <ClInclude Include="Src\Engine\UI\UiBackend.h" />
+    <ClInclude Include="Src\Pch.h" />
+    <ClInclude Include="Src\System\Core\BuildConfig.h" />
+    <ClInclude Include="Src\System\Core\CoreTypes.h" />
+    <ClInclude Include="Src\System\Core\CrashHandler.h" />
+    <ClInclude Include="Src\System\Core\JobSystem.h" />
+    <ClInclude Include="Src\System\Core\Logger.h" />
+    <ClInclude Include="Src\System\Core\Math.h" />
+    <ClInclude Include="Src\System\Core\Profiler.h" />
+    <ClInclude Include="Src\System\Core\Timer.h" />
+    <ClInclude Include="Src\System\Platform\FileSystem.h" />
+    <ClInclude Include="Src\System\Platform\InputDevice.h" />
+    <ClInclude Include="Src\System\Platform\PlatformWindow.h" />
+    <ClInclude Include="Src\System\RHI\DescriptorHeap.h" />
+    <ClInclude Include="Src\System\RHI\GpuBuffer.h" />
+    <ClInclude Include="Src\System\RHI\GraphicsCommon.h" />
+    <ClInclude Include="Src\System\RHI\GraphicsDevice.h" />
+    <ClInclude Include="Src\System\RHI\ShaderCompiler.h" />
+    <ClInclude Include="Src\System\RHI\TextureLoader.h" />
+    <ClInclude Include="Src\System\Serialization\BinarySerializer.h" />
+    <ClInclude Include="Src\System\Serialization\JsonCodec.h" />
+    <ClInclude Include="Resources\resource.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Resources\Game.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resources\GameIcon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

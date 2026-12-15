@@ -1,0 +1,25 @@
+{
+    "schemaVersion":  1,
+    "stageId":  "Stage1",
+    "displayName":  "Stage 1 - Ruined City",
+    "bgmKey":  "bgm_battle",
+    "environmentFile":  "Assets/Data/Stages/Stage1/Stage1.environment.json",
+    "missionsFile":  "Assets/Data/Stages/Stage1/Stage1.missions.json",
+    "playerCharacter":  "Player",
+    "playerSpawn":  [
+                        0,
+                        0,
+                        -5
+                    ],
+    "playerYawDeg":  0,
+    "cameraSpawnPos":  [
+                           0,
+                           3.6,
+                           -11.5
+                       ],
+    "cameraSpawnLook":  [
+                            0,
+                            1.3,
+                            2
+                        ]
+}

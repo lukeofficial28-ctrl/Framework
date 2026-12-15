@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "clipName": "Attack_2",
+  "frameRate": 60,
+  "totalFrames": 173,
+  "phases": {
+    "windupEndFrame": 71,
+    "activeEndFrame": 96,
+    "stepStartFrame": 10,
+    "stepEndFrame": 22,
+    "stepSpeed": 0.0,
+    "cancelStartFrame": 28,
+    "cancelEndFrame": 54,
+    "invincibleStartFrame": 0,
+    "invincibleEndFrame": 0
+  },
+  "events": [
+    {
+      "name": "HitBox_0",
+      "type": "HitBox",
+      "startFrame": 71,
+      "endFrame": 98,
+      "hitBox": {
+        "boneName": "root",
+        "attachToBone": true,
+        "shape": "Box",
+        "localOffset": [
+          0.0,
+          0.03999999910593033,
+          -0.5
+        ],
+        "radius": 1.0,
+        "capsuleHalfHeight": 0.4000000059604645,
+        "boxHalfExtents": [
+          2.5,
+          3.0,
+          1.0
+        ],
+        "fanAngleDegrees": 110.0,
+        "fanHeight": 1.600000023841858,
+        "damageMultiplier": 1.5,
+        "hitStopSeconds": 0.07999999821186066,
+        "knockbackForce": 6.0,
+        "isUnblockable": false
+      }
+    },
+    {
+      "name": "Audio_1",
+      "type": "Audio",
+      "startFrame": 65,
+      "endFrame": 83,
+      "audio": {
+        "audioAssetPath": "Assets/Audio/se_sword_slash.wav",
+        "volume": 0.8500000238418579
+      }
+    }
+  ]
+}

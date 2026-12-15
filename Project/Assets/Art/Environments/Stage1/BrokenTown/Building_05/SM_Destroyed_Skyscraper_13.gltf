@@ -1,0 +1,606 @@
+{
+	"asset":
+	{
+		"version": "2.0",
+		"generator": "Unreal Engine 5.8.0"
+	},
+	"scene": 0,
+	"accessors": [
+		{
+			"bufferView": 0,
+			"count": 18849,
+			"type": "SCALAR",
+			"componentType": 5123
+		},
+		{
+			"bufferView": 1,
+			"count": 17461,
+			"type": "VEC3",
+			"componentType": 5126,
+			"min": [
+				-8.09850597,
+				-0.902572334,
+				-11.5948334
+			],
+			"max": [
+				8.27656078,
+				56.1441536,
+				11.8084478
+			]
+		},
+		{
+			"bufferView": 2,
+			"count": 17461,
+			"type": "VEC3",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 3,
+			"count": 17461,
+			"type": "VEC4",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 4,
+			"count": 17461,
+			"type": "VEC2",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 5,
+			"count": 17461,
+			"type": "VEC2",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 6,
+			"count": 20817,
+			"type": "SCALAR",
+			"componentType": 5123
+		},
+		{
+			"bufferView": 7,
+			"count": 6888,
+			"type": "VEC3",
+			"componentType": 5126,
+			"min": [
+				-9.15306664,
+				-0.0101163909,
+				-12.7945576
+			],
+			"max": [
+				9.12322044,
+				61.086834,
+				12.8247385
+			]
+		},
+		{
+			"bufferView": 8,
+			"count": 6888,
+			"type": "VEC3",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 9,
+			"count": 6888,
+			"type": "VEC4",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 10,
+			"count": 6888,
+			"type": "VEC2",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 11,
+			"count": 6888,
+			"type": "VEC2",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 12,
+			"count": 3726,
+			"type": "SCALAR",
+			"componentType": 5123
+		},
+		{
+			"bufferView": 13,
+			"count": 2474,
+			"type": "VEC3",
+			"componentType": 5126,
+			"min": [
+				-9.00601006,
+				0.0098449802,
+				-12.7473269
+			],
+			"max": [
+				8.9503231,
+				57.5374107,
+				12.8247385
+			]
+		},
+		{
+			"bufferView": 14,
+			"count": 2474,
+			"type": "VEC3",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 15,
+			"count": 2474,
+			"type": "VEC4",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 16,
+			"count": 2474,
+			"type": "VEC2",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 17,
+			"count": 2474,
+			"type": "VEC2",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 18,
+			"count": 5196,
+			"type": "SCALAR",
+			"componentType": 5123
+		},
+		{
+			"bufferView": 19,
+			"count": 3968,
+			"type": "VEC3",
+			"componentType": 5126,
+			"min": [
+				-7.66202688,
+				57.3229675,
+				-9.9848938
+			],
+			"max": [
+				6.64757872,
+				72.2692871,
+				11.0318537
+			]
+		},
+		{
+			"bufferView": 20,
+			"count": 3968,
+			"type": "VEC3",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 21,
+			"count": 3968,
+			"type": "VEC4",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 22,
+			"count": 3968,
+			"type": "VEC2",
+			"componentType": 5126
+		},
+		{
+			"bufferView": 23,
+			"count": 3968,
+			"type": "VEC2",
+			"componentType": 5126
+		}
+	],
+	"buffers": [
+		{
+			"uri": "SM_Destroyed_Skyscraper_13.bin",
+			"byteLength": 1821476
+		}
+	],
+	"bufferViews": [
+		{
+			"buffer": 0,
+			"byteLength": 37698,
+			"target": 34963
+		},
+		{
+			"buffer": 0,
+			"byteLength": 209532,
+			"byteOffset": 37700,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 209532,
+			"byteOffset": 247232,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 279376,
+			"byteOffset": 456764,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 139688,
+			"byteOffset": 736140,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 139688,
+			"byteOffset": 875828,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 41634,
+			"byteOffset": 1015516,
+			"target": 34963
+		},
+		{
+			"buffer": 0,
+			"byteLength": 82656,
+			"byteOffset": 1057152,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 82656,
+			"byteOffset": 1139808,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 110208,
+			"byteOffset": 1222464,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 55104,
+			"byteOffset": 1332672,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 55104,
+			"byteOffset": 1387776,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 7452,
+			"byteOffset": 1442880,
+			"target": 34963
+		},
+		{
+			"buffer": 0,
+			"byteLength": 29688,
+			"byteOffset": 1450332,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 29688,
+			"byteOffset": 1480020,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 39584,
+			"byteOffset": 1509708,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 19792,
+			"byteOffset": 1549292,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 19792,
+			"byteOffset": 1569084,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 10392,
+			"byteOffset": 1588876,
+			"target": 34963
+		},
+		{
+			"buffer": 0,
+			"byteLength": 47616,
+			"byteOffset": 1599268,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 47616,
+			"byteOffset": 1646884,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 63488,
+			"byteOffset": 1694500,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 31744,
+			"byteOffset": 1757988,
+			"target": 34962
+		},
+		{
+			"buffer": 0,
+			"byteLength": 31744,
+			"byteOffset": 1789732,
+			"target": 34962
+		}
+	],
+	"images": [
+		{
+			"uri": "MI_Rust1_Tiled_BaseColor.png"
+		},
+		{
+			"uri": "MI_Rust1_Tiled_MetallicRoughness.png"
+		},
+		{
+			"uri": "MI_Rust1_Tiled_Normal.png"
+		},
+		{
+			"uri": "MI_MoldyConcrete_BaseColor.png"
+		},
+		{
+			"uri": "MI_MoldyConcrete_MetallicRoughness.png"
+		},
+		{
+			"uri": "MI_MoldyConcrete_Normal.png"
+		},
+		{
+			"uri": "MI_MoldyConcrete_Occlusion.png"
+		},
+		{
+			"uri": "MI_Window_BaseColor.png"
+		},
+		{
+			"uri": "MI_Window_MetallicRoughness.png"
+		},
+		{
+			"uri": "MI_Window_Normal.png"
+		},
+		{
+			"uri": "MI_Rust1_BaseColor.png"
+		},
+		{
+			"uri": "MI_Rust1_MetallicRoughness.png"
+		},
+		{
+			"uri": "MI_Rust1_Normal.png"
+		}
+	],
+	"materials": [
+		{
+			"name": "MI_Rust1_Tiled",
+			"pbrMetallicRoughness":
+			{
+				"baseColorTexture":
+				{
+					"index": 0
+				},
+				"metallicRoughnessTexture":
+				{
+					"index": 1
+				}
+			},
+			"normalTexture":
+			{
+				"index": 2
+			}
+		},
+		{
+			"name": "MI_MoldyConcrete",
+			"pbrMetallicRoughness":
+			{
+				"baseColorTexture":
+				{
+					"index": 3
+				},
+				"metallicRoughnessTexture":
+				{
+					"index": 4
+				}
+			},
+			"normalTexture":
+			{
+				"index": 5
+			},
+			"occlusionTexture":
+			{
+				"index": 6
+			}
+		},
+		{
+			"name": "MI_Window",
+			"pbrMetallicRoughness":
+			{
+				"baseColorTexture":
+				{
+					"index": 7
+				},
+				"metallicRoughnessTexture":
+				{
+					"index": 8
+				}
+			},
+			"normalTexture":
+			{
+				"index": 9
+			},
+			"alphaMode": "MASK",
+			"alphaCutoff": 0.333299994
+		},
+		{
+			"name": "MI_Rust1",
+			"pbrMetallicRoughness":
+			{
+				"baseColorTexture":
+				{
+					"index": 10
+				},
+				"metallicRoughnessTexture":
+				{
+					"index": 11
+				}
+			},
+			"normalTexture":
+			{
+				"index": 12
+			}
+		}
+	],
+	"meshes": [
+		{
+			"name": "SM_Destroyed_Skyscraper_13",
+			"primitives": [
+				{
+					"attributes":
+					{
+						"POSITION": 1,
+						"NORMAL": 2,
+						"TANGENT": 3,
+						"TEXCOORD_0": 4,
+						"TEXCOORD_1": 5
+					},
+					"indices": 0,
+					"material": 0
+				},
+				{
+					"attributes":
+					{
+						"POSITION": 7,
+						"NORMAL": 8,
+						"TANGENT": 9,
+						"TEXCOORD_0": 10,
+						"TEXCOORD_1": 11
+					},
+					"indices": 6,
+					"material": 1
+				},
+				{
+					"attributes":
+					{
+						"POSITION": 13,
+						"NORMAL": 14,
+						"TANGENT": 15,
+						"TEXCOORD_0": 16,
+						"TEXCOORD_1": 17
+					},
+					"indices": 12,
+					"material": 2
+				},
+				{
+					"attributes":
+					{
+						"POSITION": 19,
+						"NORMAL": 20,
+						"TANGENT": 21,
+						"TEXCOORD_0": 22,
+						"TEXCOORD_1": 23
+					},
+					"indices": 18,
+					"material": 3
+				}
+			]
+		}
+	],
+	"nodes": [
+		{
+			"mesh": 0
+		}
+	],
+	"samplers": [
+		{
+			"minFilter": 9987,
+			"magFilter": 9729
+		}
+	],
+	"scenes": [
+		{
+			"nodes": [
+				0
+			]
+		}
+	],
+	"textures": [
+		{
+			"name": "MI_Rust1_Tiled_BaseColor",
+			"sampler": 0,
+			"source": 0
+		},
+		{
+			"name": "MI_Rust1_Tiled_MetallicRoughness",
+			"sampler": 0,
+			"source": 1
+		},
+		{
+			"name": "MI_Rust1_Tiled_Normal",
+			"sampler": 0,
+			"source": 2
+		},
+		{
+			"name": "MI_MoldyConcrete_BaseColor",
+			"sampler": 0,
+			"source": 3
+		},
+		{
+			"name": "MI_MoldyConcrete_MetallicRoughness",
+			"sampler": 0,
+			"source": 4
+		},
+		{
+			"name": "MI_MoldyConcrete_Normal",
+			"sampler": 0,
+			"source": 5
+		},
+		{
+			"name": "MI_MoldyConcrete_Occlusion",
+			"sampler": 0,
+			"source": 6
+		},
+		{
+			"name": "MI_Window_BaseColor",
+			"sampler": 0,
+			"source": 7
+		},
+		{
+			"name": "MI_Window_MetallicRoughness",
+			"sampler": 0,
+			"source": 8
+		},
+		{
+			"name": "MI_Window_Normal",
+			"sampler": 0,
+			"source": 9
+		},
+		{
+			"name": "MI_Rust1_BaseColor",
+			"sampler": 0,
+			"source": 10
+		},
+		{
+			"name": "MI_Rust1_MetallicRoughness",
+			"sampler": 0,
+			"source": 11
+		},
+		{
+			"name": "MI_Rust1_Normal",
+			"sampler": 0,
+			"source": 12
+		}
+	]
+}

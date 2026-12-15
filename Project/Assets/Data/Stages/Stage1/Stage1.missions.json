@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "missions": [
+    {
+      "id": "Area_01",
+      "areaIndex": 1,
+      "title": "AREA 1 : [ WARNING: MUTANT CAT ]",
+      "description": "ミュータント Cat 4体の群れを殲滅せよ",
+      "autoStart": false,
+      "triggerCenter": [ 0.0, 5.0, 32.0 ],
+      "triggerHalfExtents": [ 12.5, 4.5, 12.0 ],
+      "lockBarriers": [ "Barrier_1B", "Barrier_2A" ],
+      "unlockBarriersOnClear": [ "Barrier_2A" ],
+      "waves": [
+        {
+          "characterId": "Cat",
+          "name": "Area2_Cat_01",
+          "position": [ 2.0699, 3.2292, 32.9954 ],
+          "yawDeg": 180.0
+        },
+        {
+          "characterId": "Cat",
+          "name": "Area2_Cat_02",
+          "position": [ 0.5401, 3.2292, 35.9247 ],
+          "yawDeg": 180.0
+        },
+        {
+          "characterId": "Cat",
+          "name": "Area2_Cat_03",
+          "position": [ -2.6444, 3.2292, 31.7405 ],
+          "yawDeg": 180.0
+        },
+        {
+          "characterId": "Cat",
+          "name": "Area2_Cat_04",
+          "position": [ -2.5098, 3.2292, 35.6514 ],
+          "yawDeg": 180.0
+        }
+      ]
+    },
+    {
+      "id": "Area_02",
+      "areaIndex": 2,
+      "title": "AREA 2 : [ THREAT: ARMORED CRAB ]",
+      "description": "重装甲 Crab を撃破して最上層への道を開け",
+      "autoStart": false,
+      "triggerCenter": [ 39.2, 7.5, 60.0 ],
+      "triggerHalfExtents": [ 12.5, 4.5, 11.5 ],
+      "lockBarriers": [ "Barrier_2B", "Barrier_3A" ],
+      "unlockBarriersOnClear": [ "Barrier_2B", "Barrier_3A" ],
+      "waves": [
+        {
+          "characterId": "Crab",
+          "name": "Area3_Crab_01",
+          "position": [ 37.7227, 6.4973, 59.4367 ],
+          "yawDeg": 180.0
+        }
+      ]
+    },
+    {
+      "id": "Area_03",
+      "areaIndex": 3,
+      "title": "FINAL AREA : [ APEX PREDATOR: ALPHA & OMEGA ]",
+      "description": "双子ボス AlphaCat & OmegaCat を討伐せよ",
+      "autoStart": false,
+      "bgmOverride": "bgm_boss",
+      "triggerCenter": [ 8.8, 9.5, 87.5 ],
+      "triggerHalfExtents": [ 12.5, 4.5, 12.0 ],
+      "lockBarriers": [ "Barrier_3B" ],
+      "unlockBarriersOnClear": [ "Barrier_3B" ],
+      "waves": [
+        {
+          "characterId": "AlphaCat",
+          "name": "Boss_AlphaCat",
+          "position": [ 8.0673, 8.1634, 88.0206 ],
+          "yawDeg": 180.0
+        },
+        {
+          "characterId": "OmegaCat",
+          "name": "Boss_OmegaCat",
+          "position": [ 8.1327, 8.1634, 90.4184 ],
+          "yawDeg": 180.0
+        }
+      ]
+    }
+  ]
+}

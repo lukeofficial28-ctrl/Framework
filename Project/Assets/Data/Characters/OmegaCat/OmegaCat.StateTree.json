@@ -1,0 +1,387 @@
+{
+  "name": "ST_OmegaCat",
+  "version": 1,
+  "nodes": [
+    {
+      "id": "Root",
+      "name": "Root",
+      "parentId": "",
+      "selectionBehavior": "TrySelectChildrenInOrder",
+      "enterConditions": [],
+      "tasks": [],
+      "transitions": [
+        {
+          "trigger": "OnEvent",
+          "eventTag": "OnDeath",
+          "targetStateId": "Dead",
+          "priority": 100,
+          "conditions": []
+        },
+        {
+          "trigger": "OnEvent",
+          "eventTag": "OnStaggered",
+          "targetStateId": "Staggered",
+          "priority": 90,
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Dead",
+      "name": "Dead",
+      "parentId": "Root",
+      "selectionBehavior": "TryEnterState",
+      "enterConditions": [
+        {
+          "type": "IsDead",
+          "invert": false
+        }
+      ],
+      "tasks": [
+        {
+          "type": "Dead"
+        }
+      ],
+      "transitions": []
+    },
+    {
+      "id": "Staggered",
+      "name": "Staggered",
+      "parentId": "Root",
+      "selectionBehavior": "TryEnterState",
+      "enterConditions": [
+        {
+          "type": "IsStaggered",
+          "invert": false
+        }
+      ],
+      "tasks": [
+        {
+          "type": "Stagger"
+        }
+      ],
+      "transitions": [
+        {
+          "trigger": "OnStateCompleted",
+          "eventTag": "",
+          "targetStateId": "Root",
+          "priority": 50,
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Combat",
+      "name": "Combat",
+      "parentId": "Root",
+      "selectionBehavior": "TrySelectChildrenInOrder",
+      "enterConditions": [
+        {
+          "type": "HasTarget",
+          "invert": false,
+          "boolParam": false
+        },
+        {
+          "type": "DistanceLessThan",
+          "invert": false,
+          "threshold": 0.0,
+          "stringParam": "AggroRange"
+        }
+      ],
+      "tasks": [],
+      "transitions": [
+        {
+          "trigger": "OnTick",
+          "eventTag": "",
+          "targetStateId": "Idle",
+          "priority": 10,
+          "conditions": [
+            {
+              "type": "HasTarget",
+              "invert": true,
+              "boolParam": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Attack_Heavy",
+      "name": "Attack_Heavy",
+      "parentId": "Combat",
+      "selectionBehavior": "TryEnterState",
+      "enterConditions": [
+        {
+          "type": "CooldownReady",
+          "invert": false
+        },
+        {
+          "type": "DistanceLessThan",
+          "invert": false,
+          "threshold": 0.0,
+          "stringParam": "AttackRange"
+        },
+        {
+          "type": "HealthBelow",
+          "invert": false,
+          "threshold": 0.55
+        },
+        {
+          "type": "HasCombatToken",
+          "invert": false
+        }
+      ],
+      "tasks": [
+        {
+          "type": "RotateToTarget",
+          "turnSpeed": 7.5
+        },
+        {
+          "type": "PlayMontageAndWait",
+          "stringParam": "Heavy"
+        }
+      ],
+      "transitions": [
+        {
+          "trigger": "OnStateCompleted",
+          "eventTag": "",
+          "targetStateId": "Strafe",
+          "priority": 50,
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Attack_Slash",
+      "name": "Attack_Slash",
+      "parentId": "Combat",
+      "selectionBehavior": "TryEnterState",
+      "enterConditions": [
+        {
+          "type": "CooldownReady",
+          "invert": false
+        },
+        {
+          "type": "DistanceLessThan",
+          "invert": false,
+          "threshold": 0.0,
+          "stringParam": "AttackRange"
+        },
+        {
+          "type": "HasCombatToken",
+          "invert": false
+        }
+      ],
+      "tasks": [
+        {
+          "type": "RotateToTarget",
+          "turnSpeed": 8.0
+        },
+        {
+          "type": "PlayMontageAndWait",
+          "stringParam": "Slash"
+        }
+      ],
+      "transitions": [
+        {
+          "trigger": "OnStateCompleted",
+          "eventTag": "",
+          "targetStateId": "Strafe",
+          "priority": 50,
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Chase",
+      "name": "Chase",
+      "parentId": "Combat",
+      "selectionBehavior": "TryEnterState",
+      "enterConditions": [
+        {
+          "type": "DistanceGreaterThan",
+          "invert": false,
+          "threshold": 0.0,
+          "stringParam": "AttackRange"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "MoveToTarget",
+          "speedMultiplier": 1.0,
+          "acceptanceRadius": 0.0
+        },
+        {
+          "type": "RotateToTarget",
+          "turnSpeed": 9.0
+        }
+      ],
+      "transitions": [
+        {
+          "trigger": "OnTick",
+          "eventTag": "",
+          "targetStateId": "Combat",
+          "priority": 40,
+          "conditions": [
+            {
+              "type": "ForceAttack",
+              "invert": false
+            }
+          ]
+        },
+        {
+          "trigger": "OnTick",
+          "eventTag": "",
+          "targetStateId": "Combat",
+          "priority": 30,
+          "conditions": [
+            {
+              "type": "DistanceLessThan",
+              "invert": false,
+              "threshold": 0.0,
+              "stringParam": "AttackRange"
+            },
+            {
+              "type": "CooldownReady",
+              "invert": false
+            }
+          ]
+        },
+        {
+          "trigger": "OnStateSucceeded",
+          "eventTag": "",
+          "targetStateId": "Combat",
+          "priority": 25,
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Strafe",
+      "name": "Strafe",
+      "parentId": "Combat",
+      "selectionBehavior": "TryEnterState",
+      "enterConditions": [],
+      "tasks": [
+        {
+          "type": "Strafe",
+          "speedMultiplier": 0.58
+        },
+        {
+          "type": "RotateToTarget",
+          "turnSpeed": 8.0
+        },
+        {
+          "type": "Wait",
+          "durationSec": 0.55
+        }
+      ],
+      "transitions": [
+        {
+          "trigger": "OnTick",
+          "eventTag": "",
+          "targetStateId": "Combat",
+          "priority": 45,
+          "conditions": [
+            {
+              "type": "ForceAttack",
+              "invert": false
+            }
+          ]
+        },
+        {
+          "trigger": "OnTick",
+          "eventTag": "",
+          "targetStateId": "Combat",
+          "priority": 35,
+          "conditions": [
+            {
+              "type": "CooldownReady",
+              "invert": false
+            },
+            {
+              "type": "DistanceLessThan",
+              "invert": false,
+              "threshold": 0.0,
+              "stringParam": "AttackRange"
+            },
+            {
+              "type": "HasCombatToken",
+              "invert": false
+            }
+          ]
+        },
+        {
+          "trigger": "OnTick",
+          "eventTag": "",
+          "targetStateId": "Chase",
+          "priority": 20,
+          "conditions": [
+            {
+              "type": "DistanceGreaterThan",
+              "invert": false,
+              "threshold": 0.0,
+              "stringParam": "PreferredDistance"
+            }
+          ]
+        },
+        {
+          "trigger": "OnStateCompleted",
+          "eventTag": "",
+          "targetStateId": "Combat",
+          "priority": 15,
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Idle",
+      "name": "Idle",
+      "parentId": "Root",
+      "selectionBehavior": "TryEnterState",
+      "enterConditions": [],
+      "tasks": [
+        {
+          "type": "Idle"
+        },
+        {
+          "type": "Patrol",
+          "speedMultiplier": 0.35
+        }
+      ],
+      "transitions": [
+        {
+          "trigger": "OnTick",
+          "eventTag": "",
+          "targetStateId": "Combat",
+          "priority": 30,
+          "conditions": [
+            {
+              "type": "HasTarget",
+              "invert": false,
+              "boolParam": false
+            },
+            {
+              "type": "DistanceLessThan",
+              "invert": false,
+              "threshold": 0.0,
+              "stringParam": "AggroRange"
+            }
+          ]
+        },
+        {
+          "trigger": "OnTick",
+          "eventTag": "",
+          "targetStateId": "Combat",
+          "priority": 40,
+          "conditions": [
+            {
+              "type": "ForceAttack",
+              "invert": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

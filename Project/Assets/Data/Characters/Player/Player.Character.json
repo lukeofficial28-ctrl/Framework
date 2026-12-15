@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 2,
+  "identity": {
+    "characterId": "Player",
+    "displayName": "プレイヤー (Sword)",
+    "team": "Player",
+    "isBoss": false,
+    "partnerEntityName": ""
+  },
+  "visual": {
+    "modelAssetPath": "Assets/Art/Characters/Player/Sword/Sword_Player.gltf",
+    "weaponModelPath": "Assets/Art/Weapons/Sword/Sword.gltf",
+    "weaponAttachBone": "Hand_R",
+    "weaponTrailBaseOffset": [
+      -0.035,
+      0,
+      0
+    ],
+    "weaponTrailTipOffset": [
+      -0.92,
+      -0.02,
+      0
+    ]
+  },
+  "stats": {
+    "maxHealth": 300,
+    "maxStamina": 100,
+    "staminaRegenPerSec": 26.0,
+    "dodgeStaminaCost": 25.0,
+    "attackStaminaCost": 14.0,
+    "sprintStaminaPerSec": 18.0,
+    "baseAttackPower": 22,
+    "moveSpeed": 6.2,
+    "sprintSpeed": 9.4,
+    "dodgeSpeed": 16.5,
+    "dodgeDuration": 0.24,
+    "dodgeInvincibleSec": 0.26,
+    "hurtBoxRadius": 0.45,
+    "hurtBoxHeight": 1.75,
+    "maxPoise": 0.0
+  },
+  "clips": {
+    "idle": "Idle",
+    "walk": "Run",
+    "run": "Run",
+    "dodge": "Dash_F",
+    "hit": "Hit",
+    "died": "Died",
+    "ult": "SpecialSkill"
+  },
+  "weapons": [
+    {
+      "weaponId": "weapon_dualblades",
+      "displayName": "連撃の構え (SPEED)",
+      "weaponType": "DualBlades",
+      "modelAssetPath": "Assets/Art/Weapons/Sword/Sword.gltf",
+      "attachBone": "Hand_R",
+      "trailBaseOffset": [
+        -0.02,
+        0.0,
+        0.0
+      ],
+      "trailTipOffset": [
+        -0.72,
+        -0.02,
+        0.0
+      ],
+      "damageMultiplier": 0.66,
+      "attackSpeedMultiplier": 1.26,
+      "reachMultiplier": 0.86,
+      "poiseDamageMultiplier": 0.55,
+      "ultChargeMultiplier": 1.28,
+      "incomingDamageMultiplier": 1.35,
+      "comboActions": [
+        "Sword_Combo_01",
+        "Sword_Combo_02",
+        "Sword_Combo_03",
+        "Sword_Combo_04"
+      ],
+      "heavyAttackAction": "Sword_Combo_03",
+      "dashAttackAction": "Sword_Combo_01",
+      "flashCounterAction": "Sword_Combo_03",
+      "skillAction": "SpecialSkill"
+    },
+    {
+      "weaponId": "weapon_greatsword",
+      "displayName": "重撃の構え (HEAVY)",
+      "weaponType": "GreatSword",
+      "modelAssetPath": "Assets/Art/Weapons/Sword/Sword.gltf",
+      "attachBone": "Hand_R",
+      "trailBaseOffset": [
+        -0.035,
+        0.0,
+        0.0
+      ],
+      "trailTipOffset": [
+        -0.92,
+        -0.02,
+        0.0
+      ],
+      "damageMultiplier": 1.12,
+      "attackSpeedMultiplier": 0.90,
+      "reachMultiplier": 1.08,
+      "poiseDamageMultiplier": 1.35,
+      "ultChargeMultiplier": 0.90,
+      "incomingDamageMultiplier": 0.85,
+      "comboActions": [
+        "Sword_Combo_01",
+        "Sword_Combo_02",
+        "Sword_Combo_03",
+        "Sword_Combo_04"
+      ],
+      "heavyAttackAction": "Sword_Combo_04",
+      "dashAttackAction": "Sword_Combo_01",
+      "flashCounterAction": "Sword_Combo_04",
+      "skillAction": "SpecialSkill"
+    }
+  ],
+  "comboActions": [
+    "Sword_Combo_01",
+    "Sword_Combo_02",
+    "Sword_Combo_03",
+    "Sword_Combo_04"
+  ],
+  "ai": {
+    "stateTreePath": "",
+    "aggroRange": 16.0,
+    "attackRange": 2.6,
+    "preferredDistance": 3.6,
+    "circlingSpeed": 1.6,
+    "attackCooldown": 2.0,
+    "usesCombatToken": true
+  },
+  "boss": {
+    "initialRoarDuration": 0.0,
+    "enrageRoarDuration": 0.0,
+    "hover": {},
+    "shield": {},
+    "particleFormation": {}
+  },
+  "attacks": [
+    {
+      "id": "Sword_Combo_01",
+      "displayName": "斬撃1段目 (Attack11)",
+      "clipName": "Attack11",
+      "playbackSpeed": 1.12,
+      "frameRate": 60,
+      "totalFrames": 44,
+      "phases": {
+        "windupEndFrame": 8,
+        "activeEndFrame": 22,
+        "stepStartFrame": 3,
+        "stepEndFrame": 18,
+        "stepSpeed": 4.0,
+        "cancelStartFrame": 21,
+        "cancelEndFrame": 43,
+        "invincibleStartFrame": 0,
+        "invincibleEndFrame": 0
+      },
+      "events": [
+        {
+          "name": "Slash1_HitBox",
+          "type": "HitBox",
+          "startFrame": 9,
+          "endFrame": 21,
+          "hitBox": {
+            "boneName": "Hand_R",
+            "attachToBone": false,
+            "shape": "Fan",
+            "localOffset": [
+              0.0,
+              0.85,
+              0.4
+            ],
+            "radius": 2.4,
+            "capsuleHalfHeight": 0.4,
+            "boxHalfExtents": [
+              0.5,
+              0.5,
+              0.7
+            ],
+            "fanAngleDegrees": 95.0,
+            "fanHeight": 1.4,
+            "damageMultiplier": 0.75,
+            "hitStopSeconds": 0.08,
+            "knockbackForce": 3.0,
+            "isUnblockable": false
+          }
+        },
+        {
+          "name": "Slash1_Trail",
+          "type": "VFX",
+          "startFrame": 5,
+          "endFrame": 25,
+          "vfx": {
+            "boneName": "Hand_R",
+            "localOffset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vfxAssetPath": "Assets/VFX/SlashSpark.json",
+            "enableWeaponTrail": true,
+            "trailColor": [
+              0.95,
+              0.16,
+              0.22,
+              0.88
+            ],
+            "trailWidthScale": 0.78,
+            "trailEmissiveIntensity": 1.65
+          }
+        },
+        {
+          "name": "SE_Swing1",
+          "type": "Audio",
+          "startFrame": 10,
+          "endFrame": 16,
+          "audio": {
+            "audioAssetPath": "se_sword_swing",
+            "volume": 0.50
+          }
+        }
+      ]
+    },
+    {
+      "id": "Sword_Combo_02",
+      "displayName": "斬撃2段目 (Attack12)",
+      "clipName": "Attack12",
+      "playbackSpeed": 1.12,
+      "frameRate": 60,
+      "totalFrames": 48,
+      "phases": {
+        "windupEndFrame": 10,
+        "activeEndFrame": 24,
+        "stepStartFrame": 3,
+        "stepEndFrame": 21,
+        "stepSpeed": 5.0,
+        "cancelStartFrame": 23,
+        "cancelEndFrame": 48,
+        "invincibleStartFrame": 0,
+        "invincibleEndFrame": 0
+      },
+      "events": [
+        {
+          "name": "Slash2_HitBox",
+          "type": "HitBox",
+          "startFrame": 11,
+          "endFrame": 23,
+          "hitBox": {
+            "boneName": "Hand_R",
+            "attachToBone": false,
+            "shape": "Fan",
+            "localOffset": [
+              0.0,
+              0.85,
+              0.38
+            ],
+            "radius": 2.5,
+            "capsuleHalfHeight": 0.4,
+            "boxHalfExtents": [
+              0.5,
+              0.5,
+              0.7
+            ],
+            "fanAngleDegrees": 95.0,
+            "fanHeight": 1.4,
+            "damageMultiplier": 1.0,
+            "hitStopSeconds": 0.08,
+            "knockbackForce": 4.0,
+            "isUnblockable": false
+          }
+        },
+        {
+          "name": "Slash2_Trail",
+          "type": "VFX",
+          "startFrame": 4,
+          "endFrame": 31,
+          "vfx": {
+            "boneName": "Hand_R",
+            "localOffset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vfxAssetPath": "Assets/VFX/SlashSpark.json",
+            "enableWeaponTrail": true,
+            "trailColor": [
+              0.95,
+              0.16,
+              0.22,
+              0.9
+            ],
+            "trailWidthScale": 0.82,
+            "trailEmissiveIntensity": 1.75
+          }
+        },
+        {
+          "name": "SE_Swing2a",
+          "type": "Audio",
+          "startFrame": 8,
+          "endFrame": 13,
+          "audio": {
+            "audioAssetPath": "se_sword_swing",
+            "volume": 0.44
+          }
+        },
+        {
+          "name": "SE_Swing2b",
+          "type": "Audio",
+          "startFrame": 16,
+          "endFrame": 21,
+          "audio": {
+            "audioAssetPath": "se_sword_swing_02",
+            "volume": 0.36
+          }
+        }
+      ]
+    },
+    {
+      "id": "Sword_Combo_03",
+      "displayName": "斬撃3段目 (Attack13)",
+      "clipName": "Attack13",
+      "playbackSpeed": 1.12,
+      "frameRate": 60,
+      "totalFrames": 53,
+      "phases": {
+        "windupEndFrame": 12,
+        "activeEndFrame": 28,
+        "stepStartFrame": 5,
+        "stepEndFrame": 24,
+        "stepSpeed": 6.0,
+        "cancelStartFrame": 25,
+        "cancelEndFrame": 53,
+        "invincibleStartFrame": 0,
+        "invincibleEndFrame": 0
+      },
+      "events": [
+        {
+          "name": "Slash3_HitBox",
+          "type": "HitBox",
+          "startFrame": 13,
+          "endFrame": 27,
+          "hitBox": {
+            "boneName": "Hand_R",
+            "attachToBone": false,
+            "shape": "Fan",
+            "localOffset": [
+              0.0,
+              0.88,
+              0.0
+            ],
+            "radius": 2.8,
+            "capsuleHalfHeight": 0.4,
+            "boxHalfExtents": [
+              0.5,
+              0.5,
+              0.7
+            ],
+            "fanAngleDegrees": 110.0,
+            "fanHeight": 1.5,
+            "damageMultiplier": 1.5,
+            "hitStopSeconds": 0.08,
+            "knockbackForce": 5.0,
+            "isUnblockable": false
+          }
+        },
+        {
+          "name": "Slash3_Trail",
+          "type": "VFX",
+          "startFrame": 4,
+          "endFrame": 34,
+          "vfx": {
+            "boneName": "Hand_R",
+            "localOffset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vfxAssetPath": "Assets/VFX/SlashSpark.json",
+            "enableWeaponTrail": true,
+            "trailColor": [
+              0.98,
+              0.14,
+              0.24,
+              0.92
+            ],
+            "trailWidthScale": 0.88,
+            "trailEmissiveIntensity": 1.85
+          }
+        },
+        {
+          "name": "SE_Swing3a",
+          "type": "Audio",
+          "startFrame": 9,
+          "endFrame": 14,
+          "audio": {
+            "audioAssetPath": "se_sword_swing_02",
+            "volume": 0.42
+          }
+        },
+        {
+          "name": "SE_Swing3b",
+          "type": "Audio",
+          "startFrame": 22,
+          "endFrame": 27,
+          "audio": {
+            "audioAssetPath": "se_sword_swing_heavy",
+            "volume": 0.56
+          }
+        }
+      ]
+    },
+    {
+      "id": "Sword_Combo_04",
+      "displayName": "フィニッシュ4段目 (Attack14)",
+      "clipName": "Attack14",
+      "playbackSpeed": 1.08,
+      "frameRate": 60,
+      "totalFrames": 63,
+      "phases": {
+        "windupEndFrame": 26,
+        "activeEndFrame": 40,
+        "stepStartFrame": 6,
+        "stepEndFrame": 30,
+        "stepSpeed": 8.0,
+        "cancelStartFrame": 38,
+        "cancelEndFrame": 63,
+        "invincibleStartFrame": 0,
+        "invincibleEndFrame": 0
+      },
+      "events": [
+        {
+          "name": "Slash4_HitBox",
+          "type": "HitBox",
+          "startFrame": 27,
+          "endFrame": 39,
+          "hitBox": {
+            "boneName": "Hand_R",
+            "attachToBone": false,
+            "shape": "Fan",
+            "localOffset": [
+              0.0,
+              0.88,
+              0.35
+            ],
+            "radius": 3.2,
+            "capsuleHalfHeight": 0.45,
+            "boxHalfExtents": [
+              0.6,
+              0.6,
+              0.9
+            ],
+            "fanAngleDegrees": 115.0,
+            "fanHeight": 1.6,
+            "damageMultiplier": 2.25,
+            "hitStopSeconds": 0.14,
+            "knockbackForce": 12.0,
+            "isUnblockable": false
+          }
+        },
+        {
+          "name": "Slash4_Trail",
+          "type": "VFX",
+          "startFrame": 5,
+          "endFrame": 38,
+          "vfx": {
+            "boneName": "Hand_R",
+            "localOffset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vfxAssetPath": "Assets/VFX/SlashSpark.json",
+            "enableWeaponTrail": true,
+            "trailColor": [
+              1.0,
+              0.1,
+              0.25,
+              0.96
+            ],
+            "trailWidthScale": 1.05,
+            "trailEmissiveIntensity": 2.2
+          }
+        },
+        {
+          "name": "SE_Swing4",
+          "type": "Audio",
+          "startFrame": 26,
+          "endFrame": 32,
+          "audio": {
+            "audioAssetPath": "se_sword_swing_finish",
+            "volume": 0.68
+          }
+        }
+      ]
+    },
+    {
+      "id": "SpecialSkill",
+      "displayName": "必殺技・雷光一閃 (SpecialSkill)",
+      "clipName": "SpecialSkill",
+      "playbackSpeed": 1.05,
+      "frameRate": 60,
+      "totalFrames": 110,
+      "phases": {
+        "windupEndFrame": 38,
+        "activeEndFrame": 54,
+        "stepStartFrame": 0,
+        "stepEndFrame": 0,
+        "stepSpeed": 0.0,
+        "cancelStartFrame": 95,
+        "cancelEndFrame": 110,
+        "invincibleStartFrame": 0,
+        "invincibleEndFrame": 95
+      },
+      "events": [
+        {
+          "name": "SE_Ult",
+          "type": "Audio",
+          "startFrame": 2,
+          "endFrame": 10,
+          "audio": {
+            "audioAssetPath": "se_sword_ult",
+            "volume": 1.0
+          }
+        }
+      ]
+    }
+  ]
+}

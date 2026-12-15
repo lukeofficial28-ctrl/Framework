@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "missions": [
+    {
+      "id": "EX_AbyssCore",
+      "areaIndex": 1,
+      "title": "EX STAGE : [ ABYSS CORE // ASTRAL TITAN ]",
+      "description": "後隙の武装を破壊してシールドを割り、墜落したコアへ大ダメージを叩き込め!",
+      "autoStart": true,
+      "bgmOverride": "bgm_boss",
+      "triggerCenter": [0.0, 1.0, 0.0],
+      "triggerHalfExtents": [32.0, 8.0, 32.0],
+      "lockBarriers": [],
+      "unlockBarriersOnClear": [],
+      "waves": [
+        {
+          "characterId": "AstralTitan",
+          "name": "Boss_AstralTitan",
+          "position": [0.0, 0.0, 10.0],
+          "yawDeg": 180.0
+        }
+      ]
+    }
+  ]
+}

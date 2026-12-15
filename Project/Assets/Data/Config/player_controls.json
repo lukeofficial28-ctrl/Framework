@@ -1,0 +1,19 @@
+{
+  "bindings": {
+    "MoveForward": "W",
+    "MoveBackward": "S",
+    "MoveLeft": "A",
+    "MoveRight": "D",
+    "Sprint": "LShift",
+    "Dodge": "LShift",
+    "LightAttack": "LMB",
+    "HeavyAttack": "E",
+    "LockOn": "MMB",
+    "Jump": "Space",
+    "Ultimate": "R"
+  },
+  "cameraSensitivity": 2.4000000953674316,
+  "invertCameraX": false,
+  "invertCameraY": false,
+  "autoSwitchLockOn": true
+}

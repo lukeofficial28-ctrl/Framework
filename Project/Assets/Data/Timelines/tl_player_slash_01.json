@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "clipName": "Attack_1",
+  "frameRate": 60,
+  "totalFrames": 87,
+  "phases": {
+    "windupEndFrame": 16,
+    "activeEndFrame": 36,
+    "stepStartFrame": 54,
+    "stepEndFrame": 69,
+    "stepSpeed": 2.5,
+    "cancelStartFrame": 81,
+    "cancelEndFrame": 87,
+    "invincibleStartFrame": 0,
+    "invincibleEndFrame": 0
+  },
+  "events": [
+    {
+      "name": "HitBox_main",
+      "type": "HitBox",
+      "startFrame": 17,
+      "endFrame": 34,
+      "hitBox": {
+        "boneName": "root",
+        "attachToBone": false,
+        "shape": "Fan",
+        "localOffset": [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        "radius": 3.299999952316284,
+        "capsuleHalfHeight": 0.4000000059604645,
+        "boxHalfExtents": [
+          0.6000000238418579,
+          0.6000000238418579,
+          0.800000011920929
+        ],
+        "fanAngleDegrees": 130.0,
+        "fanHeight": 2.0,
+        "damageMultiplier": 1.0,
+        "hitStopSeconds": 0.05999999865889549,
+        "knockbackForce": 4.0,
+        "isUnblockable": false
+      }
+    },
+    {
+      "name": "SE_Attack_1",
+      "type": "Audio",
+      "startFrame": 15,
+      "endFrame": 22,
+      "audio": {
+        "audioAssetPath": "se_sword_swing",
+        "volume": 0.7799999713897705
+      }
+    }
+  ]
+}

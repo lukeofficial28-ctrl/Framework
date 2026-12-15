@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "name": "vfx_hit_spark",
+  "spawnCount": 18,
+  "spawnRatePerSec": 0.0,
+  "lifetimeMin": 0.14,
+  "lifetimeMax": 0.34,
+  "speedMin": 3.0,
+  "speedMax": 7.8,
+  "gravity": -11.0,
+  "drag": 2.2,
+  "startSize": 0.085,
+  "endSize": 0.015,
+  "startColor": [1.0, 0.84, 0.34, 0.92],
+  "endColor": [1.0, 0.28, 0.06, 0.0],
+  "emissiveMultiplier": 1.55,
+  "additiveBlend": true,
+  "dissolveStrength": 0.90
+}

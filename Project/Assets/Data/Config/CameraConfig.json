@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "tps": {
+    "baseFovDeg": 60.0,
+    "targetDistance": 4.8,
+    "pivotHeight": 1.35,
+    "shoulderOffset": 0.65,
+    "defaultPitchRad": 0.24,
+    "sensitivityX": 0.0024,
+    "sensitivityY": 0.0020,
+    "horizontalFollowSpeed": 14.0,
+    "verticalFollowSpeed": 6.5,
+    "dashFovAdd": 8.0,
+    "dashDistanceAdd": 0.42
+  },
+  "lockOn": {
+    "focusPullRatio": 0.46,
+    "focusPullMax": 3.8,
+    "distanceAdd": 1.45,
+    "shoulderAdd": 1.10,
+    "pivotLiftY": 0.36,
+    "basePitchRad": 0.42,
+    "blendSpeed": 6.5
+  },
+  "collision": {
+    "smoothIn": 0.045,
+    "smoothOut": 0.28,
+    "liftAmount": 0.42,
+    "wallMargin": 0.32,
+    "minArmLength": 0.65,
+    "groundFloorOffset": -1.05
+  },
+  "ultCinematic": {
+    "telephotoFovDeg": 46.0,
+    "blendOutDurationSec": 0.42,
+    "phaseInEndSec": 0.12,
+    "phasePassEndSec": 0.55,
+    "phasePanEndSec": 0.92,
+    "passForwardDist": 10.2,
+    "passLeftOffset": 3.8,
+    "passEyeHeight": 0.70,
+    "passFocusForwardDist": 6.5,
+    "passFocusHeight": 0.95,
+    "finishForwardDist": 12.8,
+    "finishLeftOffset": 2.6,
+    "finishEyeHeight": 0.90,
+    "finishFocusForwardDist": 10.8,
+    "finishFocusHeight": 1.20
+  },
+  "introCinematic": {
+    "heroFovDeg": 50.0,
+    "frontDistStart": 3.65,
+    "frontDistEnd": 3.10,
+    "sideOffsetStart": 1.22,
+    "sideOffsetEnd": 1.02,
+    "camHeightStart": 2.55,
+    "camHeightEnd": 2.28,
+    "focusHeightStart": 1.16,
+    "focusHeightEnd": 1.40
+  },
+  "orbits": {
+    "clearOrbitDistance": 16.5,
+    "clearOrbitPitchDeg": 14.0,
+    "clearOrbitSpeedDeg": 18.0,
+    "titleOrbitRadius": 13.8,
+    "titleOrbitHeight": 6.0,
+    "titleOrbitSpeed": 0.24,
+    "titleOrbitLookAt": [ 0.0, 1.6, 0.5 ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "clipName": "Player_Slash_02",
+  "frameRate": 60,
+  "totalFrames": 54,
+  "events": [
+    {
+      "name": "Slash02_UpperHitBox",
+      "type": "HitBox",
+      "startFrame": 14,
+      "endFrame": 28,
+      "hitBox": {
+        "boneName": "RightHand",
+        "localOffset": [0.0, 0.0, 0.58],
+        "radius": 0.36,
+        "capsuleHalfHeight": 0.44,
+        "damageMultiplier": 2.1,
+        "hitStopSeconds": 0.11
+      }
+    },
+    {
+      "name": "VFX_UpperSlashTrail",
+      "type": "VFX",
+      "startFrame": 12,
+      "endFrame": 30,
+      "vfx": {
+        "boneName": "RightHand",
+        "localOffset": [0.0, 0.0, 0.55],
+        "vfxAssetPath": "Assets/VFX/SlashSpark.json",
+        "enableWeaponTrail": true,
+        "trailColor": [1.0, 0.58, 0.18, 0.82],
+        "trailWidthScale": 0.88,
+        "trailEmissiveIntensity": 1.65
+      }
+    },
+    {
+      "name": "SE_SlashUpper",
+      "type": "Audio",
+      "startFrame": 11,
+      "endFrame": 20,
+      "audio": {
+        "audioAssetPath": "Assets/Audio/se_slash_upper_02.wav",
+        "volume": 0.95
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "windowTitle": "EIDOLON // SEVER - DirectX 12",
+  "windowWidth": 1920,
+  "windowHeight": 1080,
+  "vsync": true,
+  "showSplashScreen": true,
+  "splashWidth": 720,
+  "splashHeight": 500,
+  "splashCompleteDelayMs": 220,
+  "splashBannerPath": "Assets/Art/UI/splash_keyvisual.jpg",
+  "startAtTitle": true,
+  "startEditorVisible": false,
+  "initialStageManifest": "Assets/Data/Stages/Stage1/Stage1.stage.json",
+  "defaultScenePath": "Assets/Data/Scenes/DefaultScene.json",
+  "playerEntityName": "PlayerCharacter"
+}

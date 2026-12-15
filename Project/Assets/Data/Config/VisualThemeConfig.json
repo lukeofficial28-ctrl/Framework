@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "titleCore": {
+    "coreCenterXNorm": 0.685,
+    "introDurationSec": 0.85,
+    "colorBlendSpeed": 6.5,
+    "settingsBlendSpeed": 10.0,
+    "themes": [
+      {
+        "name": "Game_Amber",
+        "primary": [ 1.00, 0.58, 0.16 ],
+        "secondary": [ 0.88, 0.18, 0.24 ],
+        "core": [ 1.00, 0.92, 0.72 ]
+      },
+      {
+        "name": "Settings_Teal",
+        "primary": [ 0.14, 0.88, 0.74 ],
+        "secondary": [ 0.06, 0.42, 0.68 ],
+        "core": [ 0.82, 1.00, 0.96 ]
+      },
+      {
+        "name": "Exit_SteelBlue",
+        "primary": [ 0.36, 0.62, 1.00 ],
+        "secondary": [ 0.14, 0.28, 0.72 ],
+        "core": [ 0.86, 0.94, 1.00 ]
+      }
+    ]
+  },
+  "postProcess": {
+    "defaultBloomThreshold": 1.25,
+    "defaultBloomSoftKnee": 0.25,
+    "defaultBloomIntensity": 0.45,
+    "defaultExposure": 1.05,
+    "desaturationRampSec": 0.95,
+    "clearMaxDesaturation": 0.88,
+    "deathMaxDesaturation": 0.94,
+    "clearPreserveEnergy": 1.0,
+    "deathPreserveEnergy": 0.45,
+    "clearVignetteAdd": 0.34,
+    "deathVignetteAdd": 0.52,
+    "deathVignetteColor": [ 0.60, 0.04, 0.08 ],
+    "clearInitialChromaticSpike": 0.055,
+    "deathInitialChromaticSpike": 0.065,
+    "deathChromaticBase": 0.008,
+    "chromaticDecaySpeed": 0.12,
+    "clearInitialFlash": 0.50,
+    "deathInitialFlash": 0.35,
+    "flashDecaySpeed": 1.8,
+    "rankStampChromaticSpike": 0.042,
+    "rankStampFlashAmount": 0.38
+  },
+  "voxelVortex": {
+    "cubeCount": 768,
+    "baseRadius": 3.05,
+    "cubeSize": 0.155,
+    "spinSpeed": 0.62,
+    "glowIntensity": 1.90,
+    "expandDurationSec": 1.05,
+    "fadeInDurationSec": 0.35,
+    "centerYOffset": 2.85,
+    "rankGradients": {
+      "S": {
+        "core": [ 1.00, 0.22, 0.02 ],
+        "mid": [ 1.00, 0.80, 0.05 ],
+        "outer": [ 1.00, 0.98, 0.50 ]
+      },
+      "A": {
+        "core": [ 0.04, 0.14, 1.00 ],
+        "mid": [ 0.00, 0.88, 1.00 ],
+        "outer": [ 0.32, 1.00, 0.84 ]
+      },
+      "B": {
+        "core": [ 0.24, 0.04, 1.00 ],
+        "mid": [ 0.78, 0.12, 1.00 ],
+        "outer": [ 1.00, 0.36, 0.84 ]
+      },
+      "C": {
+        "core": [ 0.12, 0.30, 0.92 ],
+        "mid": [ 0.36, 0.78, 1.00 ],
+        "outer": [ 0.84, 0.94, 1.00 ]
+      }
+    }
+  },
+  "grid": {
+    "minorStep": 1.0,
+    "majorStep": 10.0,
+    "fadeDistance": 80.0
+  }
+}

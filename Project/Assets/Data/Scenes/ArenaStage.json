@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "environment": {
+    "ambientSkyColor": [
+      0.1599999964237213,
+      0.20999999344348907,
+      0.30000001192092896
+    ],
+    "ambientGroundColor": [
+      0.05999999865889549,
+      0.06499999761581421,
+      0.07500000298023224
+    ],
+    "clearColor": [
+      0.03500000014901161,
+      0.04399999976158142,
+      0.06199999898672104,
+      1.0
+    ]
+  },
+  "editorCamera": {
+    "position": [
+      3.799999952316284,
+      2.799999952316284,
+      -4.5
+    ],
+    "yawDeg": -34.64094543457031,
+    "pitchDeg": -14.267804145812988,
+    "fovDeg": 60.0,
+    "moveSpeed": 8.0
+  },
+  "entities": [
+    {
+      "name": "LabFloor",
+      "transform": {
+        "position": [
+          0.0,
+          -0.014999999664723873,
+          0.0
+        ],
+        "rotationDeg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          4.5,
+          1.0,
+          4.5
+        ]
+      },
+      "meshRenderer": {
+        "enabled": true,
+        "meshAssetPath": "Primitive:Plane",
+        "baseColor": [
+          0.03799999877810478,
+          0.04399999976158142,
+          0.0560000017285347,
+          1.0
+        ],
+        "metallic": 0.019999999552965164,
+        "roughness": 0.9399999976158142
+      }
+    },
+    {
+      "name": "LabKeyLight",
+      "transform": {
+        "position": [
+          0.0,
+          12.0,
+          0.0
+        ],
+        "rotationDeg": [
+          45.999996185302734,
+          -34.999996185302734,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "directionalLight": {
+        "enabled": true,
+        "color": [
+          0.9599999785423279,
+          0.9700000286102295,
+          1.0
+        ],
+        "intensity": 1.4500000476837158
+      }
+    },
+    {
+      "name": "PlayerCharacter",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          -3.5
+        ],
+        "rotationDeg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "meshRenderer": {
+        "enabled": true,
+        "meshAssetPath": "Primitive:Humanoid",
+        "baseColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "metallic": 0.10000000149011612,
+        "roughness": 0.5
+      },
+      "animator": {
+        "enabled": true,
+        "activeClipName": "Player_Idle",
+        "looping": true
+      },
+      "combat": {
+        "enabled": true,
+        "team": "Player",
+        "maxHP": 500.0,
+        "baseAttackPower": 25.0,
+        "hurtBoxRadius": 0.44999998807907104,
+        "hurtBoxHeight": 1.7999999523162842
+      }
+    },
+    {
+      "name": "LabEnemy_Tutorial_Monster",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          1.5
+        ],
+        "rotationDeg": [
+          0.0,
+          180.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "meshRenderer": {
+        "enabled": true,
+        "meshAssetPath": "Assets/Art/Characters/Enemies/Cat/Cat.gltf",
+        "baseColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "metallic": 0.10000000149011612,
+        "roughness": 0.5
+      },
+      "animator": {
+        "enabled": true,
+        "activeClipName": "Jump",
+        "looping": true
+      },
+      "combat": {
+        "enabled": true,
+        "team": "Enemy",
+        "maxHP": 500.0,
+        "baseAttackPower": 25.0,
+        "hurtBoxRadius": 0.699999988079071,
+        "hurtBoxHeight": 1.899999976158142
+      },
+      "enemyAI": {
+        "enabled": true,
+        "canAttack": true,
+        "aggroRange": 12.0,
+        "attackRange": 2.25,
+        "moveSpeed": 2.5999999046325684,
+        "attackCooldown": 2.4000000953674316
+      }
+    }
+  ]
+}

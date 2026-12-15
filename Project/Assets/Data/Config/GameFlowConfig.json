@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "flow": {
+    "titleWarpDurationSec": 0.68,
+    "titleWarpPreloadHoldRatio": 0.55,
+    "sceneFadeInSpeed": 2.2,
+    "endSlowMotionScale": 0.22,
+    "titleBarRefreshSec": 0.25
+  },
+  "resultChoreography": {
+    "bannerDelaySec": 0.16,
+    "bannerDurationSec": 0.65,
+    "slideUpDelaySec": 1.15,
+    "slideUpDurationSec": 0.55,
+    "clearCountStartSec": 1.40,
+    "clearCountDurationSec": 0.68,
+    "deathCountStartSec": 1.05,
+    "deathCountDurationSec": 0.60,
+    "rankStampDelaySec": 2.08,
+    "rankStampDurationSec": 0.48,
+    "clearMenuDelaySec": 2.35,
+    "deathMenuDelaySec": 1.65,
+    "tickIntervalSec": 0.072
+  },
+  "scoring": {
+    "timeTierSSec": 95.0,
+    "timeTierASec": 135.0,
+    "timeTierBSec": 190.0,
+    "timeScoreS": 50,
+    "timeScoreA": 38,
+    "timeScoreB": 25,
+    "timeScoreC": 12,
+    "justDodgePointsEach": 7,
+    "justDodgeMaxPoints": 25,
+    "hitsZeroBonus": 25,
+    "hitsOneBonus": 8,
+    "hitsThreePenalty": -5,
+    "hitsSixPenalty": -18,
+    "hitsManyPenalty": -30,
+    "poiseBreakPointsEach": 4,
+    "poiseBreakMaxPoints": 12,
+    "counterPointsEach": 3,
+    "counterMaxPoints": 12,
+    "maxComboThreshold": 15,
+    "maxComboBonus": 8,
+    "rankSMinScore": 88,
+    "rankSRequireZeroHits": true,
+    "rankAMinScore": 65,
+    "rankBMinScore": 42
+  }
+}

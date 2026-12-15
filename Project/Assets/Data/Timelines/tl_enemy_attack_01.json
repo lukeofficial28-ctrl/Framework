@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "clipName": "Enemy_Attack_01",
+  "frameRate": 60,
+  "totalFrames": 70,
+  "events": [
+    {
+      "name": "Enemy_HeavyCleaveHitBox",
+      "type": "HitBox",
+      "startFrame": 33,
+      "endFrame": 46,
+      "hitBox": {
+        "boneName": "RightHand",
+        "localOffset": [0.0, 0.0, 0.6],
+        "radius": 0.38,
+        "capsuleHalfHeight": 0.42,
+        "damageMultiplier": 1.0,
+        "hitStopSeconds": 0.06
+      }
+    },
+    {
+      "name": "SE_EnemySwing",
+      "type": "Audio",
+      "startFrame": 30,
+      "endFrame": 40,
+      "audio": {
+        "audioAssetPath": "se_sword_swing",
+        "volume": 0.75
+      }
+    }
+  ]
+}
